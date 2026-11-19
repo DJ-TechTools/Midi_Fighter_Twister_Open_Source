@@ -761,8 +761,8 @@ Discarded input sections
  .text.bank_change_animation_fading
                 0x00000000        0x6 src/display_driver.o
  .text.lerp     0x00000000       0x18 src/display_driver.o
- .bss.idx.9330  0x00000000        0x1 src/display_driver.o
- .bss.colorIndex.9331
+ .bss.idx.9335  0x00000000        0x1 src/display_driver.o
+ .bss.colorIndex.9336
                 0x00000000        0x1 src/display_driver.o
  .text          0x00000000        0x0 src/input.o
  .data          0x00000000        0x0 src/input.o
@@ -1282,7 +1282,7 @@ END GROUP
 .rela.plt
  *(.rela.plt)
 
-.text           0x00000000     0xc6d0
+.text           0x00000000     0xc746
  *(.vectors)
  .vectors       0x00000000      0x1fc c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7/crtatxmega128a4u.o
                 0x00000000                __vector_default
@@ -1809,698 +1809,707 @@ END GROUP
                 0x00003bd4      0x112 src/calibration.o
                 0x00003bd4                calibration_commit
  .text.detent_demo_move
-                0x00003ce6       0xfe src/setup_mode.o
+                0x00003ce6       0xfc src/setup_mode.o
  .text.detent_demo_draw
-                0x00003de4       0x54 src/setup_mode.o
+                0x00003de2       0x58 src/setup_mode.o
  .text.setup_draw
-                0x00003e38       0xea src/setup_mode.o
+                0x00003e3a       0xea src/setup_mode.o
  .text.detent_draw
-                0x00003f22       0xe4 src/setup_mode.o
+                0x00003f24       0xe4 src/setup_mode.o
  .text.identity_init
-                0x00004006       0x14 src/setup_mode.o
-                0x00004006                identity_init
+                0x00004008       0x14 src/setup_mode.o
+                0x00004008                identity_init
  .text.bank_mode_init
-                0x0000401a       0x16 src/setup_mode.o
-                0x0000401a                bank_mode_init
+                0x0000401c       0x16 src/setup_mode.o
+                0x0000401c                bank_mode_init
  .text.bank_mode_set
-                0x00004030       0x42 src/setup_mode.o
-                0x00004030                bank_mode_set
+                0x00004032       0x42 src/setup_mode.o
+                0x00004032                bank_mode_set
  .text.identity_set
-                0x00004072       0x1a src/setup_mode.o
-                0x00004072                identity_set
+                0x00004074       0x1a src/setup_mode.o
+                0x00004074                identity_set
  .text.check_setup_mode
-                0x0000408c      0x572 src/setup_mode.o
-                0x0000408c                check_setup_mode
+                0x0000408e      0x572 src/setup_mode.o
+                0x0000408e                check_setup_mode
  .text.check_self_test
-                0x000045fe        0x4 src/self_test.o
-                0x000045fe                check_self_test
+                0x00004600        0x4 src/self_test.o
+                0x00004600                check_self_test
  .text.schedule_trigger
-                0x00004602       0x48 src/sequencer.o
-                0x00004602                schedule_trigger
+                0x00004604       0x48 src/sequencer.o
+                0x00004604                schedule_trigger
  .text.sequencer_alloc
-                0x0000464a       0x7a src/sequencer.o
-                0x0000464a                sequencer_alloc
+                0x0000464c       0x7a src/sequencer.o
+                0x0000464c                sequencer_alloc
  .text.sequencer_init
-                0x000046c4      0x1ca src/sequencer.o
-                0x000046c4                sequencer_init
+                0x000046c6      0x1ca src/sequencer.o
+                0x000046c6                sequencer_init
  .text.play_or_stop_sequence
-                0x0000488e       0x38 src/sequencer.o
-                0x0000488e                play_or_stop_sequence
+                0x00004890       0x38 src/sequencer.o
+                0x00004890                play_or_stop_sequence
  .text.reset_sequence
-                0x000048c6        0x6 src/sequencer.o
-                0x000048c6                reset_sequence
+                0x000048c8        0x6 src/sequencer.o
+                0x000048c8                reset_sequence
  .text.get_step_state
-                0x000048cc       0x2e src/sequencer.o
-                0x000048cc                get_step_state
+                0x000048ce       0x2e src/sequencer.o
+                0x000048ce                get_step_state
  .text.send_triggers
-                0x000048fa      0x162 src/sequencer.o
-                0x000048fa                send_triggers
+                0x000048fc      0x162 src/sequencer.o
+                0x000048fc                send_triggers
  .text.seq_midi_clock_handler
-                0x00004a5c       0x6a src/sequencer.o
-                0x00004a5c                seq_midi_clock_handler
+                0x00004a5e       0x6a src/sequencer.o
+                0x00004a5e                seq_midi_clock_handler
  .text.set_step_state
-                0x00004ac6       0x2e src/sequencer.o
-                0x00004ac6                set_step_state
+                0x00004ac8       0x2e src/sequencer.o
+                0x00004ac8                set_step_state
  .text.set_slot_clip
-                0x00004af4        0xc src/sequencer.o
-                0x00004af4                set_slot_clip
+                0x00004af6        0xc src/sequencer.o
+                0x00004af6                set_slot_clip
  .text.get_slot_clip
-                0x00004b00        0xc src/sequencer.o
-                0x00004b00                get_slot_clip
+                0x00004b02        0xc src/sequencer.o
+                0x00004b02                get_slot_clip
  .text.sync_clock
-                0x00004b0c       0x14 src/sequencer.o
-                0x00004b0c                sync_clock
+                0x00004b0e       0x14 src/sequencer.o
+                0x00004b0e                sync_clock
  .text.process_seq_midi
-                0x00004b20      0x15a src/sequencer.o
-                0x00004b20                process_seq_midi
+                0x00004b22      0x15a src/sequencer.o
+                0x00004b22                process_seq_midi
  .text.is_row_type
-                0x00004c7a       0x32 src/sequencer.o
-                0x00004c7a                is_row_type
+                0x00004c7c       0x32 src/sequencer.o
+                0x00004c7c                is_row_type
  .text.build_default_display
-                0x00004cac      0x23c src/sequencer_display.o
-                0x00004cac                build_default_display
+                0x00004cae      0x23c src/sequencer_display.o
+                0x00004cae                build_default_display
  .text.build_pattern_memory_display
-                0x00004ee8       0x90 src/sequencer_display.o
-                0x00004ee8                build_pattern_memory_display
+                0x00004eea       0x90 src/sequencer_display.o
+                0x00004eea                build_pattern_memory_display
  .text.build_pattern_edit_display
-                0x00004f78       0x72 src/sequencer_display.o
-                0x00004f78                build_pattern_edit_display
+                0x00004f7a       0x72 src/sequencer_display.o
+                0x00004f7a                build_pattern_edit_display
  .text.init_seq_display
-                0x00004fea       0x20 src/sequencer_display.o
-                0x00004fea                init_seq_display
+                0x00004fec       0x20 src/sequencer_display.o
+                0x00004fec                init_seq_display
  .text.run_default_display
-                0x0000500a      0x1f6 src/sequencer_display.o
-                0x0000500a                run_default_display
+                0x0000500c      0x1f6 src/sequencer_display.o
+                0x0000500c                run_default_display
  .text.run_pattern_edit_display
-                0x00005200       0x8a src/sequencer_display.o
-                0x00005200                run_pattern_edit_display
+                0x00005202       0x8a src/sequencer_display.o
+                0x00005202                run_pattern_edit_display
  .text.run_pattern_memory_display
-                0x0000528a       0x7a src/sequencer_display.o
-                0x0000528a                run_pattern_memory_display
+                0x0000528c       0x7a src/sequencer_display.o
+                0x0000528c                run_pattern_memory_display
  .text.run_sequencer_display
-                0x00005304       0x82 src/sequencer_display.o
-                0x00005304                run_sequencer_display
+                0x00005306       0x82 src/sequencer_display.o
+                0x00005306                run_sequencer_display
  .text.pattern_memory_init
-                0x00005386       0x50 src/sequencer_input.o
-                0x00005386                pattern_memory_init
+                0x00005388       0x50 src/sequencer_input.o
+                0x00005388                pattern_memory_init
  .text.get_memory_slot_states
-                0x000053d6        0xa src/sequencer_input.o
-                0x000053d6                get_memory_slot_states
+                0x000053d8        0xa src/sequencer_input.o
+                0x000053d8                get_memory_slot_states
  .text.delete_pattern_memory
-                0x000053e0       0x40 src/sequencer_input.o
-                0x000053e0                delete_pattern_memory
+                0x000053e2       0x40 src/sequencer_input.o
+                0x000053e2                delete_pattern_memory
  .text.save_pattern_memory
-                0x00005420      0x18a src/sequencer_input.o
-                0x00005420                save_pattern_memory
+                0x00005422      0x18a src/sequencer_input.o
+                0x00005422                save_pattern_memory
  .text.load_pattern_memory
-                0x000055aa      0x19c src/sequencer_input.o
-                0x000055aa                load_pattern_memory
+                0x000055ac      0x19c src/sequencer_input.o
+                0x000055ac                load_pattern_memory
  .text.process_seq_enc_buttons
-                0x00005746      0x256 src/sequencer_input.o
-                0x00005746                process_seq_enc_buttons
+                0x00005748      0x256 src/sequencer_input.o
+                0x00005748                process_seq_enc_buttons
  .text.process_sequencer_input
-                0x0000599c      0x4d6 src/sequencer_input.o
-                0x0000599c                process_sequencer_input
+                0x0000599e      0x47e src/sequencer_input.o
+                0x0000599e                process_sequencer_input
  .text.do_alternate_functions
-                0x00005e72      0x14c src/sequencer_input.o
-                0x00005e72                do_alternate_functions
+                0x00005e1c      0x14c src/sequencer_input.o
+                0x00005e1c                do_alternate_functions
  .text.process_seq_side_buttons
-                0x00005fbe      0x12e src/sequencer_input.o
-                0x00005fbe                process_seq_side_buttons
+                0x00005f68      0x12e src/sequencer_input.o
+                0x00005f68                process_seq_side_buttons
  .text.sysex_handle
-                0x000060ec       0xc8 src/sysex.o
+                0x00006096       0xc8 src/sysex.o
  .text.sysex_install_
-                0x000061b4       0x1a src/sysex.o
-                0x000061b4                sysex_install_
+                0x0000615e       0x1a src/sysex.o
+                0x0000615e                sysex_install_
  .text.sysex_handle_3sc
-                0x000061ce      0x104 src/sysex.o
-                0x000061ce                sysex_handle_3sc
+                0x00006178      0x104 src/sysex.o
+                0x00006178                sysex_handle_3sc
  .text.sysex_handle_3e
-                0x000062d2       0xb8 src/sysex.o
-                0x000062d2                sysex_handle_3e
+                0x0000627c       0xb8 src/sysex.o
+                0x0000627c                sysex_handle_3e
  .text.sysex_handle_2e
-                0x0000638a       0x78 src/sysex.o
-                0x0000638a                sysex_handle_2e
+                0x00006334       0x78 src/sysex.o
+                0x00006334                sysex_handle_2e
  .text.sysex_handle_1e
-                0x00006402       0x5c src/sysex.o
-                0x00006402                sysex_handle_1e
+                0x000063ac       0x5c src/sysex.o
+                0x000063ac                sysex_handle_1e
  .text.bank_jump_to
-                0x0000645e       0x36 src/side_switch.o
+                0x00006408       0x36 src/side_switch.o
  .text.side_switch_init
-                0x00006494       0x16 src/side_switch.o
-                0x00006494                side_switch_init
+                0x0000643e       0x16 src/side_switch.o
+                0x0000643e                side_switch_init
  .text.get_op_mode
-                0x000064aa        0xa src/side_switch.o
-                0x000064aa                get_op_mode
+                0x00006454        0xa src/side_switch.o
+                0x00006454                get_op_mode
  .text.set_op_mode
-                0x000064b4        0xa src/side_switch.o
-                0x000064b4                set_op_mode
+                0x0000645e        0xa src/side_switch.o
+                0x0000645e                set_op_mode
  .text.get_bank_select_active
-                0x000064be        0x6 src/side_switch.o
-                0x000064be                get_bank_select_active
+                0x00006468        0x6 src/side_switch.o
+                0x00006468                get_bank_select_active
  .text.side_switch_config
-                0x000064c4       0x56 src/side_switch.o
-                0x000064c4                side_switch_config
+                0x0000646e       0x56 src/side_switch.o
+                0x0000646e                side_switch_config
  .text.get_side_switch_config
-                0x0000651a        0x6 src/side_switch.o
-                0x0000651a                get_side_switch_config
+                0x000064c4        0x6 src/side_switch.o
+                0x000064c4                get_side_switch_config
  .text.draw_bank_select_overlay
-                0x00006520       0x5c src/side_switch.o
-                0x00006520                draw_bank_select_overlay
+                0x000064ca       0x5c src/side_switch.o
+                0x000064ca                draw_bank_select_overlay
  .text.do_side_switch_function
-                0x0000657c      0x378 src/side_switch.o
-                0x0000657c                do_side_switch_function
+                0x00006526      0x378 src/side_switch.o
+                0x00006526                do_side_switch_function
  .text.process_side_switch_input
-                0x000068f4       0xca src/side_switch.o
-                0x000068f4                process_side_switch_input
+                0x0000689e       0xca src/side_switch.o
+                0x0000689e                process_side_switch_input
  .text.native_mode_reset_encoder_configs
-                0x000069be       0x34 src/native_mode.o
+                0x00006968       0x34 src/native_mode.o
  .text.native_mode_is_active
-                0x000069f2        0x6 src/native_mode.o
-                0x000069f2                native_mode_is_active
+                0x0000699c        0x6 src/native_mode.o
+                0x0000699c                native_mode_is_active
  .text.native_mode_toggle
-                0x000069f8       0x1a src/native_mode.o
-                0x000069f8                native_mode_toggle
+                0x000069a2       0x1a src/native_mode.o
+                0x000069a2                native_mode_toggle
  .text.native_mode_handle_sysex_command
-                0x00006a12      0x156 src/native_mode.o
-                0x00006a12                native_mode_handle_sysex_command
+                0x000069bc      0x156 src/native_mode.o
+                0x000069bc                native_mode_handle_sysex_command
  .text.native_mode_consume_midi_event
-                0x00006b68       0x36 src/native_mode.o
-                0x00006b68                native_mode_consume_midi_event
+                0x00006b12       0x36 src/native_mode.o
+                0x00006b12                native_mode_consume_midi_event
  .text.native_mode_update_encoder_display_single
-                0x00006b9e       0xde src/native_mode.o
-                0x00006b9e                native_mode_update_encoder_display_single
+                0x00006b48       0xde src/native_mode.o
+                0x00006b48                native_mode_update_encoder_display_single
  .text.native_mode_process_encoder_input_rotary
-                0x00006c7c       0xb4 src/native_mode.o
-                0x00006c7c                native_mode_process_encoder_input_rotary
+                0x00006c26       0xb4 src/native_mode.o
+                0x00006c26                native_mode_process_encoder_input_rotary
  .text.native_mode_process_encoder_input_switch_pressed
-                0x00006d30       0x26 src/native_mode.o
-                0x00006d30                native_mode_process_encoder_input_switch_pressed
+                0x00006cda       0x26 src/native_mode.o
+                0x00006cda                native_mode_process_encoder_input_switch_pressed
  .text.native_mode_process_side_switch_pressed
-                0x00006d56       0x26 src/native_mode.o
-                0x00006d56                native_mode_process_side_switch_pressed
+                0x00006d00       0x26 src/native_mode.o
+                0x00006d00                native_mode_process_side_switch_pressed
  .text.mcu_fader_detent_raw
-                0x00006d7c       0x3a src/encoders.o
+                0x00006d26       0x3a src/encoders.o
  .text.sync_indicator_from_raw
-                0x00006db6       0x70 src/encoders.o
+                0x00006d60       0x70 src/encoders.o
  .text.shift_number_active
-                0x00006e26       0x28 src/encoders.o
+                0x00006dd0       0x28 src/encoders.o
  .text.encoder_output_number
-                0x00006e4e       0x36 src/encoders.o
+                0x00006df8       0x36 src/encoders.o
+ .text.detent_limit_low
+                0x00006e2e       0x10 src/encoders.o
+                0x00006e2e                detent_limit_low
+ .text.detent_limit_high
+                0x00006e3e        0xe src/encoders.o
+                0x00006e3e                detent_limit_high
  .text.mcu_observe_feedback_note
-                0x00006e84       0x2c src/encoders.o
-                0x00006e84                mcu_observe_feedback_note
+                0x00006e4c       0x2c src/encoders.o
+                0x00006e4c                mcu_observe_feedback_note
  .text.encoder_maps_match
-                0x00006eb0       0x4c src/encoders.o
-                0x00006eb0                encoder_maps_match
+                0x00006e78       0x4c src/encoders.o
+                0x00006e78                encoder_maps_match
  .text.encoders_alloc
-                0x00006efc       0xa0 src/encoders.o
-                0x00006efc                encoders_alloc
+                0x00006ec4       0xa0 src/encoders.o
+                0x00006ec4                encoders_alloc
  .text.bank_arena_spare
-                0x00006f9c       0x28 src/encoders.o
-                0x00006f9c                bank_arena_spare
+                0x00006f64       0x28 src/encoders.o
+                0x00006f64                bank_arena_spare
  .text.get_encoder_config
-                0x00006fc4       0xb2 src/encoders.o
-                0x00006fc4                get_encoder_config
+                0x00006f8c       0xb2 src/encoders.o
+                0x00006f8c                get_encoder_config
  .text.encoders_init
-                0x00007076      0x1d8 src/encoders.o
-                0x00007076                encoders_init
+                0x0000703e      0x1d8 src/encoders.o
+                0x0000703e                encoders_init
  .text.save_encoder_config
-                0x0000724e      0x23c src/encoders.o
-                0x0000724e                save_encoder_config
+                0x00007216      0x23c src/encoders.o
+                0x00007216                save_encoder_config
  .text.factory_reset_encoder_pages
-                0x0000748a      0x10c src/encoders.o
-                0x0000748a                factory_reset_encoder_pages
+                0x00007452      0x10c src/encoders.o
+                0x00007452                factory_reset_encoder_pages
  .text.factory_reset_encoder_config
-                0x00007596        0xe src/encoders.o
-                0x00007596                factory_reset_encoder_config
+                0x0000755e        0xe src/encoders.o
+                0x0000755e                factory_reset_encoder_config
  .text.convert_ticks_per_scan_to_value_multiplier
-                0x000075a4       0xbe src/encoders.o
-                0x000075a4                convert_ticks_per_scan_to_value_multiplier
+                0x0000756c       0xbe src/encoders.o
+                0x0000756c                convert_ticks_per_scan_to_value_multiplier
  .text.run_shift_mode
-                0x00007662      0x144 src/encoders.o
-                0x00007662                run_shift_mode
+                0x0000762a      0x144 src/encoders.o
+                0x0000762a                run_shift_mode
  .text.switch_value_from_encoder_value_enabled
-                0x000077a6       0x20 src/encoders.o
-                0x000077a6                switch_value_from_encoder_value_enabled
+                0x0000776e       0x20 src/encoders.o
+                0x0000776e                switch_value_from_encoder_value_enabled
  .text.adjust_switch_value_by_encoder_value
-                0x000077c6       0x44 src/encoders.o
-                0x000077c6                adjust_switch_value_by_encoder_value
+                0x0000778e       0x44 src/encoders.o
+                0x0000778e                adjust_switch_value_by_encoder_value
  .text.process_sw_rgb_update
-                0x0000780a      0x100 src/encoders.o
-                0x0000780a                process_sw_rgb_update
+                0x000077d2      0x100 src/encoders.o
+                0x000077d2                process_sw_rgb_update
  .text.process_sw_toggle_update
-                0x0000790a       0x38 src/encoders.o
-                0x0000790a                process_sw_toggle_update
+                0x000078d2       0x38 src/encoders.o
+                0x000078d2                process_sw_toggle_update
  .text.process_sw_animation_update
-                0x00007942       0x22 src/encoders.o
-                0x00007942                process_sw_animation_update
+                0x0000790a       0x22 src/encoders.o
+                0x0000790a                process_sw_animation_update
  .text.process_encoder_animation_update
-                0x00007964       0x22 src/encoders.o
-                0x00007964                process_encoder_animation_update
+                0x0000792c       0x22 src/encoders.o
+                0x0000792c                process_encoder_animation_update
  .text.animation_is_switch_rgb
-                0x00007986       0x16 src/encoders.o
-                0x00007986                animation_is_switch_rgb
+                0x0000794e       0x16 src/encoders.o
+                0x0000794e                animation_is_switch_rgb
  .text.animation_is_encoder_indicator
-                0x0000799c       0x10 src/encoders.o
-                0x0000799c                animation_is_encoder_indicator
+                0x00007964       0x10 src/encoders.o
+                0x00007964                animation_is_encoder_indicator
  .text.update_encoder_display
-                0x000079ac      0x372 src/encoders.o
-                0x000079ac                update_encoder_display
+                0x00007974      0x372 src/encoders.o
+                0x00007974                update_encoder_display
  .text.current_encoder_bank
-                0x00007d1e        0x6 src/encoders.o
-                0x00007d1e                current_encoder_bank
+                0x00007ce6        0x6 src/encoders.o
+                0x00007ce6                current_encoder_bank
  .text.scale_encoder_value
-                0x00007d24        0xe src/encoders.o
-                0x00007d24                scale_encoder_value
+                0x00007cec        0xe src/encoders.o
+                0x00007cec                scale_encoder_value
  .text.clamp_encoder_raw_value
-                0x00007d32       0x1a src/encoders.o
-                0x00007d32                clamp_encoder_raw_value
- .text.process_encoder_input_rotary_detent
-                0x00007d4c      0x138 src/encoders.o
-                0x00007d4c                process_encoder_input_rotary_detent
+                0x00007cfa       0x1a src/encoders.o
+                0x00007cfa                clamp_encoder_raw_value
+ .text.encoder_is_in_detent_sized
+                0x00007d14       0x36 src/encoders.o
+                0x00007d14                encoder_is_in_detent_sized
  .text.encoder_is_in_detent
-                0x00007e84       0x12 src/encoders.o
-                0x00007e84                encoder_is_in_detent
+                0x00007d4a        0x6 src/encoders.o
+                0x00007d4a                encoder_is_in_detent
  .text.encoder_is_in_deadzone
-                0x00007e96       0x12 src/encoders.o
-                0x00007e96                encoder_is_in_deadzone
+                0x00007d50       0x12 src/encoders.o
+                0x00007d50                encoder_is_in_deadzone
  .text.encoder_is_in_shift_state
-                0x00007ea8       0x8c src/encoders.o
-                0x00007ea8                encoder_is_in_shift_state
+                0x00007d62       0x8c src/encoders.o
+                0x00007d62                encoder_is_in_shift_state
  .text.get_virtual_encoder_id
-                0x00007f34       0x24 src/encoders.o
-                0x00007f34                get_virtual_encoder_id
+                0x00007dee       0x24 src/encoders.o
+                0x00007dee                get_virtual_encoder_id
  .text.transfer_this_encoder_value_to_other_banks
-                0x00007f58      0x1de src/encoders.o
-                0x00007f58                transfer_this_encoder_value_to_other_banks
+                0x00007e12      0x1de src/encoders.o
+                0x00007e12                transfer_this_encoder_value_to_other_banks
  .text.transfer_encoder_values_to_other_banks
-                0x00008136       0x1a src/encoders.o
-                0x00008136                transfer_encoder_values_to_other_banks
+                0x00007ff0       0x1a src/encoders.o
+                0x00007ff0                transfer_encoder_values_to_other_banks
  .text.change_encoder_bank
-                0x00008150       0x7e src/encoders.o
-                0x00008150                change_encoder_bank
+                0x0000800a       0x7e src/encoders.o
+                0x0000800a                change_encoder_bank
  .text.refresh_display
-                0x000081ce        0x6 src/encoders.o
-                0x000081ce                refresh_display
+                0x00008088        0x6 src/encoders.o
+                0x00008088                refresh_display
  .text.process_encoder_input_rotary_relative
-                0x000081d4      0x1ae src/encoders.o
-                0x000081d4                process_encoder_input_rotary_relative
+                0x0000808e      0x1ae src/encoders.o
+                0x0000808e                process_encoder_input_rotary_relative
  .text.bank_select_value
-                0x00008382       0x9c src/encoders.o
+                0x0000823c       0x9c src/encoders.o
  .text.send_program_selection
-                0x0000841e       0x46 src/encoders.o
+                0x000082d8       0x46 src/encoders.o
  .text.send_encoder_midi
-                0x00008464      0x1ec src/encoders.o
-                0x00008464                send_encoder_midi
+                0x0000831e      0x1ec src/encoders.o
+                0x0000831e                send_encoder_midi
  .text.send_element_midi
-                0x00008650      0x2a2 src/encoders.o
-                0x00008650                send_element_midi
+                0x0000850a      0x29e src/encoders.o
+                0x0000850a                send_element_midi
  .text.process_encoder_input_switch
-                0x000088f2      0x66e src/encoders.o
-                0x000088f2                process_encoder_input_switch
+                0x000087a8      0x66e src/encoders.o
+                0x000087a8                process_encoder_input_switch
+ .text.process_encoder_input_rotary_detent
+                0x00008e16      0x1c2 src/encoders.o
+                0x00008e16                process_encoder_input_rotary_detent
  .text.process_encoder_input_rotary_deadzone
-                0x00008f60      0x14a src/encoders.o
-                0x00008f60                process_encoder_input_rotary_deadzone
+                0x00008fd8      0x14a src/encoders.o
+                0x00008fd8                process_encoder_input_rotary_deadzone
  .text.process_encoder_input_rotary_absolute
-                0x000090aa      0x1ea src/encoders.o
-                0x000090aa                process_encoder_input_rotary_absolute
+                0x00009122      0x1ea src/encoders.o
+                0x00009122                process_encoder_input_rotary_absolute
  .text.process_encoder_input_rotary
-                0x00009294      0x10a src/encoders.o
-                0x00009294                process_encoder_input_rotary
+                0x0000930c      0x108 src/encoders.o
+                0x0000930c                process_encoder_input_rotary
  .text.process_encoder_input
-                0x0000939e       0xa8 src/encoders.o
-                0x0000939e                process_encoder_input
+                0x00009414       0xa8 src/encoders.o
+                0x00009414                process_encoder_input
  .text.process_vpot_ring_update
-                0x00009446       0x44 src/encoders.o
+                0x000094bc       0x44 src/encoders.o
  .text.process_fader_update
-                0x0000948a       0xe4 src/encoders.o
+                0x00009500       0xe4 src/encoders.o
  .text.process_pitchbend_midi
-                0x0000956e       0x68 src/encoders.o
-                0x0000956e                process_pitchbend_midi
+                0x000095e4       0x68 src/encoders.o
+                0x000095e4                process_pitchbend_midi
  .text.encoder_midi_type_is_relative
-                0x000095d6       0x3a src/encoders.o
-                0x000095d6                encoder_midi_type_is_relative
+                0x0000964c       0x3a src/encoders.o
+                0x0000964c                encoder_midi_type_is_relative
  .text.process_indicator_update
-                0x00009610       0xc0 src/encoders.o
-                0x00009610                process_indicator_update
+                0x00009686       0xc0 src/encoders.o
+                0x00009686                process_indicator_update
  .text.process_element_midi
-                0x000096d0      0x27c src/encoders.o
-                0x000096d0                process_element_midi
+                0x00009746      0x27c src/encoders.o
+                0x00009746                process_element_midi
  .text.midi_init
-                0x0000994c       0x2e src/midi.o
-                0x0000994c                midi_init
+                0x000099c2       0x2e src/midi.o
+                0x000099c2                midi_init
  .text.midi_is_usb
-                0x0000997a       0x12 src/midi.o
-                0x0000997a                midi_is_usb
+                0x000099f0       0x12 src/midi.o
+                0x000099f0                midi_is_usb
  .text.update_clock_counter
-                0x0000998c      0x160 src/midi.o
-                0x0000998c                update_clock_counter
+                0x00009a02      0x160 src/midi.o
+                0x00009a02                update_clock_counter
  .text.get_counts_per_tick
-                0x00009aec       0x12 src/midi.o
-                0x00009aec                get_counts_per_tick
+                0x00009b62       0x12 src/midi.o
+                0x00009b62                get_counts_per_tick
  .text.clock_is_stable
-                0x00009afe        0x6 src/midi.o
-                0x00009afe                clock_is_stable
+                0x00009b74        0x6 src/midi.o
+                0x00009b74                clock_is_stable
  .text.midi_clock
-                0x00009b04       0x52 src/midi.o
-                0x00009b04                midi_clock
+                0x00009b7a       0x52 src/midi.o
+                0x00009b7a                midi_clock
  .text.real_time_start
-                0x00009b56       0x2a src/midi.o
-                0x00009b56                real_time_start
+                0x00009bcc       0x2a src/midi.o
+                0x00009bcc                real_time_start
  .text.real_time_stop
-                0x00009b80        0xe src/midi.o
-                0x00009b80                real_time_stop
+                0x00009bf6        0xe src/midi.o
+                0x00009bf6                real_time_stop
  .text.midi_stream_raw_note
-                0x00009b8e       0x50 src/midi.o
-                0x00009b8e                midi_stream_raw_note
+                0x00009c04       0x50 src/midi.o
+                0x00009c04                midi_stream_raw_note
  .text.midi_stream_raw_cc
-                0x00009bde       0x42 src/midi.o
-                0x00009bde                midi_stream_raw_cc
+                0x00009c54       0x42 src/midi.o
+                0x00009c54                midi_stream_raw_cc
  .text.midi_stream_raw_program_change
-                0x00009c20       0x40 src/midi.o
-                0x00009c20                midi_stream_raw_program_change
+                0x00009c96       0x40 src/midi.o
+                0x00009c96                midi_stream_raw_program_change
  .text.midi_stream_raw_pitchbend
-                0x00009c60       0x4e src/midi.o
-                0x00009c60                midi_stream_raw_pitchbend
+                0x00009cd6       0x4e src/midi.o
+                0x00009cd6                midi_stream_raw_pitchbend
  .text.midi_stream_sysex
-                0x00009cae       0xba src/midi.o
-                0x00009cae                midi_stream_sysex
+                0x00009d24       0xba src/midi.o
+                0x00009d24                midi_stream_sysex
  .text.mackie_sysex_byte
-                0x00009d68       0x66 src/midi.o
+                0x00009dde       0x66 src/midi.o
  .text.process_midi_packet
-                0x00009dce      0x17c src/midi.o
-                0x00009dce                process_midi_packet
+                0x00009e44      0x17c src/midi.o
+                0x00009e44                process_midi_packet
  .text.CALLBACK_USB_GetDescriptor
-                0x00009f4a       0x88 src/Descriptors.o
-                0x00009f4a                CALLBACK_USB_GetDescriptor
+                0x00009fc0       0x88 src/Descriptors.o
+                0x00009fc0                CALLBACK_USB_GetDescriptor
  .text.display_animation_timer
-                0x00009fd2       0x62 src/display_driver.o
+                0x0000a048       0x62 src/display_driver.o
  .text.display_frame_timer
-                0x0000a034       0x8c src/display_driver.o
+                0x0000a0aa       0x8c src/display_driver.o
  .text.display_init
-                0x0000a0c0       0xfa src/display_driver.o
-                0x0000a0c0                display_init
+                0x0000a136       0xfa src/display_driver.o
+                0x0000a136                display_init
  .text.display_enable
-                0x0000a1ba        0x8 src/display_driver.o
-                0x0000a1ba                display_enable
+                0x0000a230        0x8 src/display_driver.o
+                0x0000a230                display_enable
  .text.display_disable
-                0x0000a1c2        0x8 src/display_driver.o
-                0x0000a1c2                display_disable
+                0x0000a238        0x8 src/display_driver.o
+                0x0000a238                display_disable
  .text.clear_display_buffer
-                0x0000a1ca       0x10 src/display_driver.o
-                0x0000a1ca                clear_display_buffer
+                0x0000a240       0x10 src/display_driver.o
+                0x0000a240                clear_display_buffer
  .text.build_indicator_pattern
-                0x0000a1da      0x432 src/display_driver.o
-                0x0000a1da                build_indicator_pattern
+                0x0000a250      0x432 src/display_driver.o
+                0x0000a250                build_indicator_pattern
  .text.set_encoder_indicator_level
-                0x0000a60c      0x100 src/display_driver.o
-                0x0000a60c                set_encoder_indicator_level
+                0x0000a682      0x100 src/display_driver.o
+                0x0000a682                set_encoder_indicator_level
  .text.set_encoder_indicator
-                0x0000a70c       0x18 src/display_driver.o
-                0x0000a70c                set_encoder_indicator
+                0x0000a782       0x18 src/display_driver.o
+                0x0000a782                set_encoder_indicator
  .text.set_rgb_trim
-                0x0000a724       0x1e src/display_driver.o
-                0x0000a724                set_rgb_trim
+                0x0000a79a       0x1e src/display_driver.o
+                0x0000a79a                set_rgb_trim
  .text.set_rgb_trim_bypass
-                0x0000a742        0x6 src/display_driver.o
-                0x0000a742                set_rgb_trim_bypass
+                0x0000a7b8        0x6 src/display_driver.o
+                0x0000a7b8                set_rgb_trim_bypass
  .text.build_rgb
-                0x0000a748      0x11a src/display_driver.o
-                0x0000a748                build_rgb
+                0x0000a7be      0x11a src/display_driver.o
+                0x0000a7be                build_rgb
  .text.set_indicator_pattern_level
-                0x0000a862       0x36 src/display_driver.o
-                0x0000a862                set_indicator_pattern_level
+                0x0000a8d8       0x36 src/display_driver.o
+                0x0000a8d8                set_indicator_pattern_level
  .text.set_indicator_pattern
-                0x0000a898        0xe src/display_driver.o
-                0x0000a898                set_indicator_pattern
+                0x0000a90e        0xe src/display_driver.o
+                0x0000a90e                set_indicator_pattern
  .text.set_encoder_rgb_level
-                0x0000a8a6       0x28 src/display_driver.o
-                0x0000a8a6                set_encoder_rgb_level
+                0x0000a91c       0x28 src/display_driver.o
+                0x0000a91c                set_encoder_rgb_level
  .text.set_encoder_rgb
-                0x0000a8ce       0x10 src/display_driver.o
-                0x0000a8ce                set_encoder_rgb
+                0x0000a944       0x10 src/display_driver.o
+                0x0000a944                set_encoder_rgb
  .text.clear_encoder_indent
-                0x0000a8de       0x24 src/display_driver.o
-                0x0000a8de                clear_encoder_indent
+                0x0000a954       0x24 src/display_driver.o
+                0x0000a954                clear_encoder_indent
  .text.set_encoder_indent
-                0x0000a902       0x44 src/display_driver.o
-                0x0000a902                set_encoder_indent
+                0x0000a978       0x44 src/display_driver.o
+                0x0000a978                set_encoder_indent
  .text.strobe_animation
-                0x0000a946       0x1e src/display_driver.o
-                0x0000a946                strobe_animation
+                0x0000a9bc       0x1e src/display_driver.o
+                0x0000a9bc                strobe_animation
  .text.pulse_animation
-                0x0000a964       0x54 src/display_driver.o
-                0x0000a964                pulse_animation
+                0x0000a9da       0x54 src/display_driver.o
+                0x0000a9da                pulse_animation
  .text.run_encoder_animation
-                0x0000a9b8      0x40e src/display_driver.o
-                0x0000a9b8                run_encoder_animation
+                0x0000aa2e      0x40e src/display_driver.o
+                0x0000aa2e                run_encoder_animation
  .text.setting_confirmation_animation
-                0x0000adc6      0x236 src/display_driver.o
-                0x0000adc6                setting_confirmation_animation
+                0x0000ae3c      0x236 src/display_driver.o
+                0x0000ae3c                setting_confirmation_animation
  .text.bank_change_animation
-                0x0000affc       0xac src/display_driver.o
-                0x0000affc                bank_change_animation
+                0x0000b072       0xac src/display_driver.o
+                0x0000b072                bank_change_animation
  .text.rainbow_wave_frame
-                0x0000b0a8      0x16a src/display_driver.o
-                0x0000b0a8                rainbow_wave_frame
+                0x0000b11e      0x16a src/display_driver.o
+                0x0000b11e                rainbow_wave_frame
  .text.sleep_frame
-                0x0000b212       0x32 src/display_driver.o
-                0x0000b212                sleep_frame
+                0x0000b288       0x32 src/display_driver.o
+                0x0000b288                sleep_frame
  .text.reset_idle_timer
-                0x0000b244       0x22 src/display_driver.o
-                0x0000b244                reset_idle_timer
+                0x0000b2ba       0x22 src/display_driver.o
+                0x0000b2ba                reset_idle_timer
  .text.random16
-                0x0000b266       0x3e src/display_driver.o
-                0x0000b266                random16
+                0x0000b2dc       0x3e src/display_driver.o
+                0x0000b2dc                random16
  .text.build_sparkles
-                0x0000b2a4       0x8c src/display_driver.o
-                0x0000b2a4                build_sparkles
+                0x0000b31a       0x8c src/display_driver.o
+                0x0000b31a                build_sparkles
  .text.run_sparkle
-                0x0000b330      0x142 src/display_driver.o
-                0x0000b330                run_sparkle
+                0x0000b3a6      0x142 src/display_driver.o
+                0x0000b3a6                run_sparkle
  .text.reset_pulse_animation
-                0x0000b472        0xa src/display_driver.o
-                0x0000b472                reset_pulse_animation
+                0x0000b4e8        0xa src/display_driver.o
+                0x0000b4e8                reset_pulse_animation
  .text.encoder_scan
-                0x0000b47c      0x288 src/input.o
-                0x0000b47c                encoder_scan
- .text.do_task  0x0000b704       0x1c src/input.o
-                0x0000b704                do_task
+                0x0000b4f2      0x288 src/input.o
+                0x0000b4f2                encoder_scan
+ .text.do_task  0x0000b77a       0x1c src/input.o
+                0x0000b77a                do_task
  .text.input_init
-                0x0000b720      0x110 src/input.o
-                0x0000b720                input_init
+                0x0000b796      0x110 src/input.o
+                0x0000b796                input_init
  .text.schedule_task
-                0x0000b830       0x46 src/input.o
-                0x0000b830                schedule_task
+                0x0000b8a6       0x46 src/input.o
+                0x0000b8a6                schedule_task
  .text.cancel_task
-                0x0000b876       0x16 src/input.o
-                0x0000b876                cancel_task
+                0x0000b8ec       0x16 src/input.o
+                0x0000b8ec                cancel_task
  .text.get_encoder_value
-                0x0000b88c        0xe src/input.o
-                0x0000b88c                get_encoder_value
+                0x0000b902        0xe src/input.o
+                0x0000b902                get_encoder_value
  .text.get_encoder_cycle_count
-                0x0000b89a       0x16 src/input.o
-                0x0000b89a                get_encoder_cycle_count
+                0x0000b910       0x16 src/input.o
+                0x0000b910                get_encoder_cycle_count
  .text.update_encoder_switch_state
-                0x0000b8b0       0x54 src/input.o
-                0x0000b8b0                update_encoder_switch_state
+                0x0000b926       0x54 src/input.o
+                0x0000b926                update_encoder_switch_state
  .text.get_enc_switch_state
-                0x0000b904        0xa src/input.o
-                0x0000b904                get_enc_switch_state
+                0x0000b97a        0xa src/input.o
+                0x0000b97a                get_enc_switch_state
  .text.get_enc_switch_down
-                0x0000b90e        0xa src/input.o
-                0x0000b90e                get_enc_switch_down
+                0x0000b984        0xa src/input.o
+                0x0000b984                get_enc_switch_down
  .text.get_enc_switch_up
-                0x0000b918        0xa src/input.o
-                0x0000b918                get_enc_switch_up
+                0x0000b98e        0xa src/input.o
+                0x0000b98e                get_enc_switch_up
  .text.update_side_switch_state
-                0x0000b922       0x86 src/input.o
-                0x0000b922                update_side_switch_state
+                0x0000b998       0x86 src/input.o
+                0x0000b998                update_side_switch_state
  .text.get_side_switch_state
-                0x0000b9a8        0x8 src/input.o
-                0x0000b9a8                get_side_switch_state
+                0x0000ba1e        0x8 src/input.o
+                0x0000ba1e                get_side_switch_state
  .text.get_side_switch_down
-                0x0000b9b0        0x8 src/input.o
-                0x0000b9b0                get_side_switch_down
+                0x0000ba26        0x8 src/input.o
+                0x0000ba26                get_side_switch_down
  .text.get_side_switch_up
-                0x0000b9b8        0x8 src/input.o
-                0x0000b9b8                get_side_switch_up
+                0x0000ba2e        0x8 src/input.o
+                0x0000ba2e                get_side_switch_up
  .text.encoder_is_active
-                0x0000b9c0       0x14 src/input.o
-                0x0000b9c0                encoder_is_active
+                0x0000ba36       0x14 src/input.o
+                0x0000ba36                encoder_is_active
  .text.Midifighter_Task
-                0x0000b9d4      0x160 src/main.o
-                0x0000b9d4                Midifighter_Task
+                0x0000ba4a      0x160 src/main.o
+                0x0000ba4a                Midifighter_Task
  .text.main_loop
-                0x0000bb34        0xe src/main.o
-                0x0000bb34                main_loop
+                0x0000bbaa        0xe src/main.o
+                0x0000bbaa                main_loop
  .text.init_serial_from_signature
-                0x0000bb42       0x9e src/main.o
-                0x0000bb42                init_serial_from_signature
+                0x0000bbb8       0x9e src/main.o
+                0x0000bbb8                init_serial_from_signature
  .text.system_init
-                0x0000bbe0       0x98 src/main.o
-                0x0000bbe0                system_init
+                0x0000bc56       0x98 src/main.o
+                0x0000bc56                system_init
  .text.startup.main
-                0x0000bc78       0x8a src/main.o
-                0x0000bc78                main
+                0x0000bcee       0x8a src/main.o
+                0x0000bcee                main
  .text.EVENT_USB_Device_ConfigurationChanged
-                0x0000bd02       0x34 src/main.o
-                0x0000bd02                EVENT_USB_Device_ConfigurationChanged
+                0x0000bd78       0x34 src/main.o
+                0x0000bd78                EVENT_USB_Device_ConfigurationChanged
  .text.EVENT_USB_Device_ControlRequest
-                0x0000bd36        0x2 src/main.o
-                0x0000bd36                EVENT_USB_Device_ControlRequest
+                0x0000bdac        0x2 src/main.o
+                0x0000bdac                EVENT_USB_Device_ControlRequest
  .text.avr-libc.fplib
-                0x0000bd38        0xa c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(addsf3.o)
-                0x0000bd38                __subsf3
-                0x0000bd3a                __addsf3
+                0x0000bdae        0xa c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(addsf3.o)
+                0x0000bdae                __subsf3
+                0x0000bdb0                __addsf3
  .text.avr-libc.fplib
-                0x0000bd42       0xc0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(addsf3x.o)
-                0x0000bd5c                __addsf3x
+                0x0000bdb8       0xc0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(addsf3x.o)
+                0x0000bdd2                __addsf3x
  .text.avr-libc.fplib
-                0x0000be02        0x8 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(cmpsf2.o)
-                0x0000be02                __nesf2
-                0x0000be02                __eqsf2
-                0x0000be02                __cmpsf2
-                0x0000be02                __ltsf2
-                0x0000be02                __lesf2
+                0x0000be78        0x8 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(cmpsf2.o)
+                0x0000be78                __nesf2
+                0x0000be78                __eqsf2
+                0x0000be78                __cmpsf2
+                0x0000be78                __ltsf2
+                0x0000be78                __lesf2
  .text.avr-libc.fplib
-                0x0000be0a        0x4 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(divsf3.o)
-                0x0000be0a                __divsf3
+                0x0000be80        0x4 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(divsf3.o)
+                0x0000be80                __divsf3
  .text.avr-libc.fplib
-                0x0000be0e       0xcc c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(divsf3x.o)
-                0x0000be24                __divsf3x
-                0x0000be28                __divsf3_pse
+                0x0000be84       0xcc c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(divsf3x.o)
+                0x0000be9a                __divsf3x
+                0x0000be9e                __divsf3_pse
  .text.avr-libc.fplib
-                0x0000beda        0xa c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(fixsfsi.o)
-                0x0000beda                __fixsfsi
+                0x0000bf50        0xa c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(fixsfsi.o)
+                0x0000bf50                __fixsfsi
  .text.avr-libc.fplib
-                0x0000bee4       0x58 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(fixunssfsi.o)
-                0x0000bee4                __fixunssfsi
+                0x0000bf5a       0x58 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(fixunssfsi.o)
+                0x0000bf5a                __fixunssfsi
  .text.avr-libc.fplib
-                0x0000bf3c       0x7a c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(floatsisf.o)
-                0x0000bf3c                __floatunsisf
-                0x0000bf40                __floatsisf
+                0x0000bfb2       0x7a c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(floatsisf.o)
+                0x0000bfb2                __floatunsisf
+                0x0000bfb6                __floatsisf
  .text.avr-libc.fplib
-                0x0000bfb6       0x9c c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(fmod.o)
-                0x0000bfc4                fmod
+                0x0000c02c       0x9c c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(fmod.o)
+                0x0000c03a                fmod
  .text.avr-libc.fplib
-                0x0000c052       0x48 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(fp_cmp.o)
-                0x0000c052                __fp_cmp
+                0x0000c0c8       0x48 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(fp_cmp.o)
+                0x0000c0c8                __fp_cmp
  .text.avr-libc.fplib
-                0x0000c09a        0xc c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(fp_inf.o)
-                0x0000c09a                __fp_inf
+                0x0000c110        0xc c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(fp_inf.o)
+                0x0000c110                __fp_inf
  .text.avr-libc.fplib
-                0x0000c0a6       0x1c c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(fp_mpack.o)
-                0x0000c0a6                __fp_mpack
-                0x0000c0aa                __fp_mpack_finite
+                0x0000c11c       0x1c c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(fp_mpack.o)
+                0x0000c11c                __fp_mpack
+                0x0000c120                __fp_mpack_finite
  .text.avr-libc.fplib
-                0x0000c0c2        0x6 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(fp_nan.o)
-                0x0000c0c2                __fp_nan
+                0x0000c138        0x6 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(fp_nan.o)
+                0x0000c138                __fp_nan
  .text.avr-libc.fplib
-                0x0000c0c8        0xe c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(fp_pscA.o)
-                0x0000c0c8                __fp_pscA
+                0x0000c13e        0xe c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(fp_pscA.o)
+                0x0000c13e                __fp_pscA
  .text.avr-libc.fplib
-                0x0000c0d6        0xe c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(fp_pscB.o)
-                0x0000c0d6                __fp_pscB
+                0x0000c14c        0xe c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(fp_pscB.o)
+                0x0000c14c                __fp_pscB
  .text.avr-libc.fplib
-                0x0000c0e4       0x22 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(fp_round.o)
-                0x0000c0e4                __fp_round
+                0x0000c15a       0x22 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(fp_round.o)
+                0x0000c15a                __fp_round
  .text.avr-libc.fplib
-                0x0000c106       0x44 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(fp_split3.o)
-                0x0000c106                __fp_split3
-                0x0000c116                __fp_splitA
+                0x0000c17c       0x44 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(fp_split3.o)
+                0x0000c17c                __fp_split3
+                0x0000c18c                __fp_splitA
  .text.avr-libc.fplib
-                0x0000c14a        0xe c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(fp_zero.o)
-                0x0000c14a                __fp_zero
-                0x0000c14c                __fp_szero
+                0x0000c1c0        0xe c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(fp_zero.o)
+                0x0000c1c0                __fp_zero
+                0x0000c1c2                __fp_szero
  .text.avr-libc.fplib
-                0x0000c158        0x8 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(gesf2.o)
-                0x0000c158                __gesf2
-                0x0000c158                __gtsf2
+                0x0000c1ce        0x8 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(gesf2.o)
+                0x0000c1ce                __gesf2
+                0x0000c1ce                __gtsf2
  .text.avr-libc.fplib
-                0x0000c160        0x4 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(mulsf3.o)
-                0x0000c160                __mulsf3
+                0x0000c1d6        0x4 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(mulsf3.o)
+                0x0000c1d6                __mulsf3
  .text.avr-libc.fplib
-                0x0000c164       0xc2 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(mulsf3x.o)
-                0x0000c178                __mulsf3x
-                0x0000c17c                __mulsf3_pse
+                0x0000c1da       0xc2 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(mulsf3x.o)
+                0x0000c1ee                __mulsf3x
+                0x0000c1f2                __mulsf3_pse
  .text.avr-libc.fplib
-                0x0000c226       0x98 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(pow.o)
-                0x0000c226                pow
+                0x0000c29c       0x98 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(pow.o)
+                0x0000c29c                pow
  .text.avr-libc.fplib
-                0x0000c2be        0xc c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(sin.o)
-                0x0000c2be                sin
+                0x0000c334        0xc c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(sin.o)
+                0x0000c334                sin
  .text.avr-libc.fplib
-                0x0000c2ca       0x62 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(exp.o)
-                0x0000c2d4                exp
+                0x0000c340       0x62 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(exp.o)
+                0x0000c34a                exp
  .text.avr-libc.fplib
-                0x0000c32c       0x4a c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(fp_powser.o)
-                0x0000c32c                __fp_powser
+                0x0000c3a2       0x4a c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(fp_powser.o)
+                0x0000c3a2                __fp_powser
  .text.avr-libc.fplib
-                0x0000c376       0x50 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(fp_rempio2.o)
-                0x0000c378                __fp_rempio2
+                0x0000c3ec       0x50 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(fp_rempio2.o)
+                0x0000c3ee                __fp_rempio2
  .text.avr-libc.fplib
-                0x0000c3c6       0x22 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(fp_sinus.o)
-                0x0000c3c6                __fp_sinus
+                0x0000c43c       0x22 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(fp_sinus.o)
+                0x0000c43c                __fp_sinus
  .text.avr-libc.fplib
-                0x0000c3e8        0xe c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(inverse.o)
-                0x0000c3e8                inverse
+                0x0000c45e        0xe c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(inverse.o)
+                0x0000c45e                inverse
  .text.avr-libc.fplib
-                0x0000c3f6       0x6c c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(ldexp.o)
-                0x0000c3fa                ldexp
+                0x0000c46c       0x6c c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(ldexp.o)
+                0x0000c470                ldexp
  .text.avr-libc.fplib
-                0x0000c462       0x8a c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(log.o)
-                0x0000c46c                log
+                0x0000c4d8       0x8a c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(log.o)
+                0x0000c4e2                log
  .text.avr-libc.fplib
-                0x0000c4ec       0x66 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(modf.o)
-                0x0000c4ec                modf
-                0x0000c4ec                modff
+                0x0000c562       0x66 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(modf.o)
+                0x0000c562                modf
+                0x0000c562                modff
  .text.avr-libc.fplib
-                0x0000c552       0x22 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(fp_powsodd.o)
-                0x0000c552                __fp_powsodd
+                0x0000c5c8       0x22 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libm.a(fp_powsodd.o)
+                0x0000c5c8                __fp_powsodd
  .text.libgcc.div
-                0x0000c574       0x18 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avrxmega7\libgcc.a(_udivmodqi4.o)
-                0x0000c574                __udivmodqi4
+                0x0000c5ea       0x18 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avrxmega7\libgcc.a(_udivmodqi4.o)
+                0x0000c5ea                __udivmodqi4
  .text.libgcc.div
-                0x0000c58c       0x1a c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avrxmega7\libgcc.a(_divmodqi4.o)
-                0x0000c58c                __divmodqi4
+                0x0000c602       0x1a c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avrxmega7\libgcc.a(_divmodqi4.o)
+                0x0000c602                __divmodqi4
  .text.libgcc.div
-                0x0000c5a6       0x28 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avrxmega7\libgcc.a(_udivmodhi4.o)
-                0x0000c5a6                __udivmodhi4
+                0x0000c61c       0x28 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avrxmega7\libgcc.a(_udivmodhi4.o)
+                0x0000c61c                __udivmodhi4
  .text.libgcc.div
-                0x0000c5ce       0x26 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avrxmega7\libgcc.a(_divmodhi4.o)
-                0x0000c5ce                _div
-                0x0000c5ce                __divmodhi4
+                0x0000c644       0x26 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avrxmega7\libgcc.a(_divmodhi4.o)
+                0x0000c644                _div
+                0x0000c644                __divmodhi4
  .text.libgcc.div
-                0x0000c5f4       0x44 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avrxmega7\libgcc.a(_udivmodsi4.o)
-                0x0000c5f4                __udivmodsi4
+                0x0000c66a       0x44 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avrxmega7\libgcc.a(_udivmodsi4.o)
+                0x0000c66a                __udivmodsi4
  .text.libgcc.div
-                0x0000c638       0x28 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avrxmega7\libgcc.a(_divmodsi4.o)
-                0x0000c638                __divmodsi4
+                0x0000c6ae       0x28 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avrxmega7\libgcc.a(_divmodsi4.o)
+                0x0000c6ae                __divmodsi4
  .text.libgcc.div
-                0x0000c660       0x10 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avrxmega7\libgcc.a(_negsi2.o)
-                0x0000c660                __negsi2
- .text.libgcc   0x0000c670       0x12 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avrxmega7\libgcc.a(_tablejump2.o)
-                0x0000c670                __tablejump2__
+                0x0000c6d6       0x10 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avrxmega7\libgcc.a(_negsi2.o)
+                0x0000c6d6                __negsi2
+ .text.libgcc   0x0000c6e6       0x12 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avrxmega7\libgcc.a(_tablejump2.o)
+                0x0000c6e6                __tablejump2__
  .text.libgcc.mul
-                0x0000c682       0x1e c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avrxmega7\libgcc.a(_umulhisi3.o)
-                0x0000c682                __umulhisi3
+                0x0000c6f8       0x1e c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avrxmega7\libgcc.a(_umulhisi3.o)
+                0x0000c6f8                __umulhisi3
  .text.libgcc.mul
-                0x0000c6a0        0xc c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avrxmega7\libgcc.a(_usmulhisi3.o)
-                0x0000c6a0                __usmulhisi3
-                0x0000c6a2                __usmulhisi3_tail
+                0x0000c716        0xc c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avrxmega7\libgcc.a(_usmulhisi3.o)
+                0x0000c716                __usmulhisi3
+                0x0000c718                __usmulhisi3_tail
  .text.avr-libc
-                0x0000c6ac       0x12 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libc.a(memcpy.o)
-                0x0000c6ac                memcpy
+                0x0000c722       0x12 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libc.a(memcpy.o)
+                0x0000c722                memcpy
  .text.avr-libc
-                0x0000c6be        0xe c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libc.a(memset.o)
-                0x0000c6be                memset
-                0x0000c6cc                . = ALIGN (0x2)
+                0x0000c734        0xe c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega7\libc.a(memset.o)
+                0x0000c734                memset
+                0x0000c742                . = ALIGN (0x2)
  *(.fini9)
- .fini9         0x0000c6cc        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avrxmega7\libgcc.a(_exit.o)
-                0x0000c6cc                _exit
-                0x0000c6cc                exit
+ .fini9         0x0000c742        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avrxmega7\libgcc.a(_exit.o)
+                0x0000c742                _exit
+                0x0000c742                exit
  *(.fini9)
  *(.fini8)
  *(.fini8)
@@ -2519,11 +2528,11 @@ END GROUP
  *(.fini1)
  *(.fini1)
  *(.fini0)
- .fini0         0x0000c6cc        0x4 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avrxmega7\libgcc.a(_exit.o)
+ .fini0         0x0000c742        0x4 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avrxmega7\libgcc.a(_exit.o)
  *(.fini0)
-                0x0000c6d0                _etext = .
+                0x0000c746                _etext = .
 
-.data           0x00802000      0x120 load address 0x0000c6d0
+.data           0x00802000      0x11c load address 0x0000c746
                 0x00802000                PROVIDE (__data_start, .)
  *(.data)
  *(.data*)
@@ -2552,7 +2561,7 @@ END GROUP
  .data.g_midi_sysex_channel
                 0x00802017        0x1 src/midi.o
                 0x00802017                g_midi_sysex_channel
- .data.USART_SPI_OPTIONS.9056
+ .data.USART_SPI_OPTIONS.9061
                 0x00802018        0x6 src/display_driver.o
  .data.g_seed16
                 0x0080201e        0x2 src/display_driver.o
@@ -2571,7 +2580,7 @@ END GROUP
  .rodata        0x0080209d       0x10 src/display_driver.o
  .rodata        0x008020ad        0x8 src/main.o
  *(.rodata*)
- .rodata.channel_color.9153
+ .rodata.channel_color.9158
                 0x008020b5        0xc src/calibration.o
  .rodata.cal_defaults
                 0x008020c1        0x3 src/calibration.o
@@ -2584,365 +2593,359 @@ END GROUP
  .rodata.indicator_pattern
                 0x008020cd        0x8 src/sequencer_display.o
                 0x008020cd                indicator_pattern
- .rodata.encoder_detent_limit_high
-                0x008020d5        0x2 src/encoders.o
-                0x008020d5                encoder_detent_limit_high
- .rodata.encoder_detent_limit_low
-                0x008020d7        0x2 src/encoders.o
-                0x008020d7                encoder_detent_limit_low
  .rodata.mackie_query
-                0x008020d9        0x7 src/midi.o
+                0x008020d5        0x7 src/midi.o
  .rodata.sleep_timeout_map
-                0x008020e0        0x8 src/display_driver.o
-                0x008020e0                sleep_timeout_map
+                0x008020dc        0x8 src/display_driver.o
+                0x008020dc                sleep_timeout_map
  .rodata.bank_anim_quadrants
-                0x008020e8       0x10 src/display_driver.o
+                0x008020e4       0x10 src/display_driver.o
  .rodata.bank_anim_columns
-                0x008020f8       0x10 src/display_driver.o
+                0x008020f4       0x10 src/display_driver.o
  .rodata.EncoderActionByState
-                0x00802108       0x10 src/input.o
-                0x00802108                EncoderActionByState
+                0x00802104       0x10 src/input.o
+                0x00802104                EncoderActionByState
  .rodata.velocity_calc_offset
-                0x00802118        0x4 src/input.o
-                0x00802118                velocity_calc_offset
+                0x00802114        0x4 src/input.o
+                0x00802114                velocity_calc_offset
  .rodata.velocity_calc_slope
-                0x0080211c        0x4 src/input.o
-                0x0080211c                velocity_calc_slope
+                0x00802118        0x4 src/input.o
+                0x00802118                velocity_calc_slope
  *(.gnu.linkonce.r*)
-                0x00802120                . = ALIGN (0x2)
-                0x00802120                _edata = .
-                0x00802120                PROVIDE (__data_end, .)
+                0x0080211c                . = ALIGN (0x2)
+                0x0080211c                _edata = .
+                0x0080211c                PROVIDE (__data_end, .)
 
-.bss            0x00802120     0x1c3a
-                0x00802120                PROVIDE (__bss_start, .)
+.bss            0x0080211c     0x1c3a
+                0x0080211c                PROVIDE (__bss_start, .)
  *(.bss)
  *(.bss*)
  .bss.tc_tce0_ccd_callback
-                0x00802120        0x2 src/ASF/xmega/drivers/tc/tc.o
+                0x0080211c        0x2 src/ASF/xmega/drivers/tc/tc.o
  .bss.tc_tce0_ccc_callback
-                0x00802122        0x2 src/ASF/xmega/drivers/tc/tc.o
+                0x0080211e        0x2 src/ASF/xmega/drivers/tc/tc.o
  .bss.tc_tce0_ccb_callback
-                0x00802124        0x2 src/ASF/xmega/drivers/tc/tc.o
+                0x00802120        0x2 src/ASF/xmega/drivers/tc/tc.o
  .bss.tc_tce0_cca_callback
-                0x00802126        0x2 src/ASF/xmega/drivers/tc/tc.o
+                0x00802122        0x2 src/ASF/xmega/drivers/tc/tc.o
  .bss.tc_tce0_err_callback
-                0x00802128        0x2 src/ASF/xmega/drivers/tc/tc.o
+                0x00802124        0x2 src/ASF/xmega/drivers/tc/tc.o
  .bss.tc_tce0_ovf_callback
-                0x0080212a        0x2 src/ASF/xmega/drivers/tc/tc.o
+                0x00802126        0x2 src/ASF/xmega/drivers/tc/tc.o
  .bss.tc_tcd1_ccb_callback
-                0x0080212c        0x2 src/ASF/xmega/drivers/tc/tc.o
+                0x00802128        0x2 src/ASF/xmega/drivers/tc/tc.o
  .bss.tc_tcd1_cca_callback
-                0x0080212e        0x2 src/ASF/xmega/drivers/tc/tc.o
+                0x0080212a        0x2 src/ASF/xmega/drivers/tc/tc.o
  .bss.tc_tcd1_err_callback
-                0x00802130        0x2 src/ASF/xmega/drivers/tc/tc.o
+                0x0080212c        0x2 src/ASF/xmega/drivers/tc/tc.o
  .bss.tc_tcd1_ovf_callback
-                0x00802132        0x2 src/ASF/xmega/drivers/tc/tc.o
+                0x0080212e        0x2 src/ASF/xmega/drivers/tc/tc.o
  .bss.tc_tcd0_ccd_callback
-                0x00802134        0x2 src/ASF/xmega/drivers/tc/tc.o
+                0x00802130        0x2 src/ASF/xmega/drivers/tc/tc.o
  .bss.tc_tcd0_ccc_callback
-                0x00802136        0x2 src/ASF/xmega/drivers/tc/tc.o
+                0x00802132        0x2 src/ASF/xmega/drivers/tc/tc.o
  .bss.tc_tcd0_ccb_callback
-                0x00802138        0x2 src/ASF/xmega/drivers/tc/tc.o
+                0x00802134        0x2 src/ASF/xmega/drivers/tc/tc.o
  .bss.tc_tcd0_cca_callback
-                0x0080213a        0x2 src/ASF/xmega/drivers/tc/tc.o
+                0x00802136        0x2 src/ASF/xmega/drivers/tc/tc.o
  .bss.tc_tcd0_err_callback
-                0x0080213c        0x2 src/ASF/xmega/drivers/tc/tc.o
+                0x00802138        0x2 src/ASF/xmega/drivers/tc/tc.o
  .bss.tc_tcd0_ovf_callback
-                0x0080213e        0x2 src/ASF/xmega/drivers/tc/tc.o
+                0x0080213a        0x2 src/ASF/xmega/drivers/tc/tc.o
  .bss.tc_tcc1_ccb_callback
-                0x00802140        0x2 src/ASF/xmega/drivers/tc/tc.o
+                0x0080213c        0x2 src/ASF/xmega/drivers/tc/tc.o
  .bss.tc_tcc1_cca_callback
-                0x00802142        0x2 src/ASF/xmega/drivers/tc/tc.o
+                0x0080213e        0x2 src/ASF/xmega/drivers/tc/tc.o
  .bss.tc_tcc1_err_callback
-                0x00802144        0x2 src/ASF/xmega/drivers/tc/tc.o
+                0x00802140        0x2 src/ASF/xmega/drivers/tc/tc.o
  .bss.tc_tcc1_ovf_callback
-                0x00802146        0x2 src/ASF/xmega/drivers/tc/tc.o
+                0x00802142        0x2 src/ASF/xmega/drivers/tc/tc.o
  .bss.tc_tcc0_ccd_callback
-                0x00802148        0x2 src/ASF/xmega/drivers/tc/tc.o
+                0x00802144        0x2 src/ASF/xmega/drivers/tc/tc.o
  .bss.tc_tcc0_ccc_callback
-                0x0080214a        0x2 src/ASF/xmega/drivers/tc/tc.o
+                0x00802146        0x2 src/ASF/xmega/drivers/tc/tc.o
  .bss.tc_tcc0_ccb_callback
-                0x0080214c        0x2 src/ASF/xmega/drivers/tc/tc.o
+                0x00802148        0x2 src/ASF/xmega/drivers/tc/tc.o
  .bss.tc_tcc0_cca_callback
-                0x0080214e        0x2 src/ASF/xmega/drivers/tc/tc.o
+                0x0080214a        0x2 src/ASF/xmega/drivers/tc/tc.o
  .bss.tc_tcc0_err_callback
-                0x00802150        0x2 src/ASF/xmega/drivers/tc/tc.o
+                0x0080214c        0x2 src/ASF/xmega/drivers/tc/tc.o
  .bss.tc_tcc0_ovf_callback
-                0x00802152        0x2 src/ASF/xmega/drivers/tc/tc.o
+                0x0080214e        0x2 src/ASF/xmega/drivers/tc/tc.o
  .bss.cal_blocked
-                0x00802154        0x2 src/calibration.o
+                0x00802150        0x2 src/calibration.o
  .bss.cal_level
-                0x00802156       0x30 src/calibration.o
+                0x00802152       0x30 src/calibration.o
  .bss.setup_detent_dirty
-                0x00802186        0x1 src/setup_mode.o
+                0x00802182        0x1 src/setup_mode.o
  .bss.setup_dead_zone_size
-                0x00802187        0x1 src/setup_mode.o
+                0x00802183        0x1 src/setup_mode.o
  .bss.setup_detent_size
-                0x00802188        0x1 src/setup_mode.o
+                0x00802184        0x1 src/setup_mode.o
  .bss.setup_boot_held
-                0x00802189        0x2 src/setup_mode.o
+                0x00802185        0x2 src/setup_mode.o
  .bss.setup_banks_accum
-                0x0080218b        0x1 src/setup_mode.o
+                0x00802187        0x1 src/setup_mode.o
  .bss.setup_banks_dirty
-                0x0080218c        0x1 src/setup_mode.o
+                0x00802188        0x1 src/setup_mode.o
  .bss.setup_banks
-                0x0080218d        0x1 src/setup_mode.o
+                0x00802189        0x1 src/setup_mode.o
  .bss.setup_detent_accum
-                0x0080218e        0x1 src/setup_mode.o
+                0x0080218a        0x1 src/setup_mode.o
  .bss.setup_trim_dirty
-                0x0080218f        0x1 src/setup_mode.o
+                0x0080218b        0x1 src/setup_mode.o
  .bss.setup_identity_dirty
-                0x00802190        0x1 src/setup_mode.o
+                0x0080218c        0x1 src/setup_mode.o
  .bss.setup_identity
-                0x00802191        0x1 src/setup_mode.o
+                0x0080218d        0x1 src/setup_mode.o
  .bss.g_seq_available
-                0x00802192        0x1 src/sequencer.o
-                0x00802192                g_seq_available
+                0x0080218e        0x1 src/sequencer.o
+                0x0080218e                g_seq_available
  .bss.rythmIndex
-                0x00802193        0x1 src/sequencer.o
-                0x00802193                rythmIndex
+                0x0080218f        0x1 src/sequencer.o
+                0x0080218f                rythmIndex
  .bss.start_pattern
-                0x00802194        0x1 src/sequencer.o
-                0x00802194                start_pattern
- .bss.lastIndex.9128
-                0x00802195        0x1 src/sequencer_display.o
- .bss.idx.9088  0x00802196        0x1 src/sequencer_display.o
- .bss.prev_seq_state.9089
-                0x00802197        0x1 src/sequencer_display.o
- .bss.prev_seq_side_sw_state.9078
-                0x00802198        0x1 src/sequencer_input.o
+                0x00802190        0x1 src/sequencer.o
+                0x00802190                start_pattern
+ .bss.lastIndex.9133
+                0x00802191        0x1 src/sequencer_display.o
+ .bss.idx.9093  0x00802192        0x1 src/sequencer_display.o
+ .bss.prev_seq_state.9094
+                0x00802193        0x1 src/sequencer_display.o
+ .bss.prev_seq_side_sw_state.9083
+                0x00802194        0x1 src/sequencer_input.o
  .bss.seq_memory_slot_state
-                0x00802199        0x2 src/sequencer_input.o
+                0x00802195        0x2 src/sequencer_input.o
  .bss.swing_enabled
-                0x0080219b        0x1 src/sequencer_input.o
-                0x0080219b                swing_enabled
+                0x00802197        0x1 src/sequencer_input.o
+                0x00802197                swing_enabled
  .bss.swing_amount
-                0x0080219c        0x1 src/sequencer_input.o
-                0x0080219c                swing_amount
+                0x00802198        0x1 src/sequencer_input.o
+                0x00802198                swing_amount
  .bss.shift_active
-                0x0080219d        0x1 src/sequencer_input.o
-                0x0080219d                shift_active
+                0x00802199        0x1 src/sequencer_input.o
+                0x00802199                shift_active
  .bss.sysex_state
-                0x0080219e        0x2 src/sysex.o
-                0x0080219e                sysex_state
+                0x0080219a        0x2 src/sysex.o
+                0x0080219a                sysex_state
  .bss.sysExCommandMap
-                0x008021a0       0x10 src/sysex.o
-                0x008021a0                sysExCommandMap
+                0x0080219c       0x10 src/sysex.o
+                0x0080219c                sysExCommandMap
  .bss.sysex_is_reading
-                0x008021b0        0x1 src/sysex.o
-                0x008021b0                sysex_is_reading
+                0x008021ac        0x1 src/sysex.o
+                0x008021ac                sysex_is_reading
  .bss.sysex_ptr
-                0x008021b1        0x2 src/sysex.o
-                0x008021b1                sysex_ptr
- .bss.prev_side_switch_state.9101
-                0x008021b3        0x1 src/side_switch.o
- .bss.mode      0x008021b4        0x2 src/side_switch.o
+                0x008021ad        0x2 src/sysex.o
+                0x008021ad                sysex_ptr
+ .bss.prev_side_switch_state.9106
+                0x008021af        0x1 src/side_switch.o
+ .bss.mode      0x008021b0        0x2 src/side_switch.o
  .bss.g_bank_select_active
-                0x008021b6        0x1 src/side_switch.o
-                0x008021b6                g_bank_select_active
+                0x008021b2        0x1 src/side_switch.o
+                0x008021b2                g_bank_select_active
  .bss.side_switch_toggle_state
-                0x008021b7        0x8 src/side_switch.o
+                0x008021b3        0x8 src/side_switch.o
  .bss.side_sw_cfg
-                0x008021bf        0xd src/side_switch.o
+                0x008021bb        0xd src/side_switch.o
  .bss.bank_hold_scans
-                0x008021cc        0x1 src/side_switch.o
+                0x008021c8        0x1 src/side_switch.o
  .bss.bank_hold_origin
-                0x008021cd        0x1 src/side_switch.o
- .bss.idx.9633  0x008021ce        0x1 src/encoders.o
- .bss.idx.9464  0x008021cf        0x1 src/encoders.o
- .bss.relative_fine_value.9408
-                0x008021d0       0x20 src/encoders.o
+                0x008021c9        0x1 src/side_switch.o
+ .bss.idx.9643  0x008021ca        0x1 src/encoders.o
+ .bss.idx.9474  0x008021cb        0x1 src/encoders.o
+ .bss.relative_fine_value.9418
+                0x008021cc       0x20 src/encoders.o
  .bss.prevSwAnimationValue
-                0x008021f0       0x10 src/encoders.o
+                0x008021ec       0x10 src/encoders.o
  .bss.prevEncoderAnimationValue
-                0x00802200       0x10 src/encoders.o
+                0x008021fc       0x10 src/encoders.o
  .bss.prevSwitchColorValue
-                0x00802210       0x10 src/encoders.o
+                0x0080220c       0x10 src/encoders.o
  .bss.prevIndicatorValue
-                0x00802220       0x10 src/encoders.o
+                0x0080221c       0x10 src/encoders.o
  .bss.mcu_flip_on
-                0x00802230        0x1 src/encoders.o
+                0x0080222c        0x1 src/encoders.o
  .bss.mcu_touch_timer
-                0x00802231       0x10 src/encoders.o
+                0x0080222d       0x10 src/encoders.o
  .bss.mcu_touch_note
-                0x00802241       0x10 src/encoders.o
+                0x0080223d       0x10 src/encoders.o
  .bss.encoder_bank
-                0x00802251        0x1 src/encoders.o
+                0x0080224d        0x1 src/encoders.o
  .bss.bank_arena
-                0x00802252      0xc80 src/encoders.o
+                0x0080224e      0xc80 src/encoders.o
  .bss.mackie_match
-                0x00802ed2        0x1 src/midi.o
+                0x00802ece        0x1 src/midi.o
  .bss.tick_counter
-                0x00802ed3        0x1 src/midi.o
+                0x00802ecf        0x1 src/midi.o
  .bss.clock_stable
-                0x00802ed4        0x1 src/midi.o
- .bss.average   0x00802ed5        0x4 src/midi.o
+                0x00802ed0        0x1 src/midi.o
+ .bss.average   0x00802ed1        0x4 src/midi.o
  .bss.prev_count
-                0x00802ed9        0x4 src/midi.o
+                0x00802ed5        0x4 src/midi.o
  .bss.midi_clock_enabled
-                0x00802edd        0x1 src/midi.o
-                0x00802edd                midi_clock_enabled
+                0x00802ed9        0x1 src/midi.o
+                0x00802ed9                midi_clock_enabled
  .bss.midi_port_mode
-                0x00802ede        0x2 src/midi.o
+                0x00802eda        0x2 src/midi.o
  .bss.g_device_identity
-                0x00802ee0        0x1 src/Descriptors.o
-                0x00802ee0                g_device_identity
+                0x00802edc        0x1 src/Descriptors.o
+                0x00802edc                g_device_identity
  .bss.sleep_mode_active
-                0x00802ee1        0x1 src/display_driver.o
-                0x00802ee1                sleep_mode_active
+                0x00802edd        0x1 src/display_driver.o
+                0x00802edd                sleep_mode_active
  .bss.idle_timer
-                0x00802ee2        0x4 src/display_driver.o
-                0x00802ee2                idle_timer
+                0x00802ede        0x4 src/display_driver.o
+                0x00802ede                idle_timer
  .bss.rainbow_phase
-                0x00802ee6        0x2 src/display_driver.o
+                0x00802ee2        0x2 src/display_driver.o
  .bss.sleep_animation_type
-                0x00802ee8        0x1 src/display_driver.o
-                0x00802ee8                sleep_animation_type
+                0x00802ee4        0x1 src/display_driver.o
+                0x00802ee4                sleep_animation_type
  .bss.sleep_timeout_minutes
-                0x00802ee9        0x1 src/display_driver.o
-                0x00802ee9                sleep_timeout_minutes
+                0x00802ee5        0x1 src/display_driver.o
+                0x00802ee5                sleep_timeout_minutes
  .bss.sparkle_intensity
-                0x00802eea       0x10 src/display_driver.o
+                0x00802ee6       0x10 src/display_driver.o
  .bss.sparkle_count
-                0x00802efa        0x1 src/display_driver.o
+                0x00802ef6        0x1 src/display_driver.o
  .bss.rgb_trim_bypass
-                0x00802efb        0x1 src/display_driver.o
+                0x00802ef7        0x1 src/display_driver.o
  .bss.animation_frames_remaining
-                0x00802efc        0x2 src/display_driver.o
-                0x00802efc                animation_frames_remaining
+                0x00802ef8        0x2 src/display_driver.o
+                0x00802ef8                animation_frames_remaining
  .bss.rgb_color_setting
-                0x00802efe       0x10 src/display_driver.o
+                0x00802efa       0x10 src/display_driver.o
  .bss.s_bank_anim_level
-                0x00802f0e        0x2 src/display_driver.o
+                0x00802f0a        0x2 src/display_driver.o
  .bss.s_bank_anim_fading
-                0x00802f10        0x1 src/display_driver.o
+                0x00802f0c        0x1 src/display_driver.o
  .bss.pulse_anim_origin
-                0x00802f11        0x1 src/display_driver.o
+                0x00802f0d        0x1 src/display_driver.o
  .bss.display_frame_buffer
-                0x00802f12      0xa00 src/display_driver.o
+                0x00802f0e      0xa00 src/display_driver.o
  .bss.side_switch_buffer_pos
-                0x00803912        0x1 src/input.o
+                0x0080390e        0x1 src/input.o
  .bss.enc_switch_buffer_pos
-                0x00803913        0x1 src/input.o
+                0x0080390f        0x1 src/input.o
  .bss.task_is_scheduled
-                0x00803914        0x1 src/input.o
+                0x00803910        0x1 src/input.o
  .bss.scheduled_task
-                0x00803915        0x2 src/input.o
+                0x00803911        0x2 src/input.o
  .bss.encoder_chb_state_prev
-                0x00803917        0x2 src/input.o
-                0x00803917                encoder_chb_state_prev
+                0x00803913        0x2 src/input.o
+                0x00803913                encoder_chb_state_prev
  .bss.encoder_cha_state_prev
-                0x00803919        0x2 src/input.o
-                0x00803919                encoder_cha_state_prev
- .bss.ms_timer  0x0080391b        0x4 src/input.o
+                0x00803915        0x2 src/input.o
+                0x00803915                encoder_cha_state_prev
+ .bss.ms_timer  0x00803917        0x4 src/input.o
  .bss.watchdog_flag
-                0x0080391f        0x1 src/main.o
-                0x0080391f                watchdog_flag
+                0x0080391b        0x1 src/main.o
+                0x0080391b                watchdog_flag
  *(COMMON)
- COMMON         0x00803920        0x6 src/ASF/common/services/sleepmgr/xmega/sleepmgr.o
-                0x00803920                sleepmgr_locks
- COMMON         0x00803926        0x8 src/ASF/xmega/drivers/dma/dma.o
-                0x00803926                dma_data
- COMMON         0x0080392e       0x45 src/colorMap.o
-                0x0080392e                global_rgb_brightness
-                0x0080392f                encoder_last_movement
-                0x0080393f                global_animation_channels
-                0x00803940                global_bank_animations_enabled
-                0x00803941                global_super_knob_end
-                0x00803942                global_ind_brightness
-                0x00803943                global_detent_size
-                0x00803944                global_disable_shift_sw_midi
-                0x00803945                global_super_knob_start
-                0x00803946                midi_system_channel
-                0x00803947                dmach_conf
-                0x00803952                global_dead_zone_size
-                0x00803953                encoder_event_cycle_counts
- COMMON         0x00803973        0x3 src/LUFA/LUFA/Drivers/USB/Core/DeviceStandardReq.o
-                0x00803973                USB_Device_ConfigurationNumber
-                0x00803974                USB_Device_CurrentlySelfPowered
-                0x00803975                USB_Device_RemoteWakeupEnabled
- COMMON         0x00803976        0xa src/LUFA/LUFA/Drivers/USB/Core/USBTask.o
-                0x00803976                USB_IsInitialized
-                0x00803977                USB_DeviceState
-                0x00803978                USB_ControlRequest
- COMMON         0x00803980      0x191 src/LUFA/LUFA/Drivers/USB/Core/XMEGA/Endpoint_XMEGA.o
-                0x00803980                USB_Endpoint_SelectedFIFO
-                0x00803982                USB_Endpoint_SelectedHandle
-                0x00803984                USB_Endpoint_SelectedEndpoint
-                0x00803985                USB_Endpoint_FIFOs
- COMMON         0x00803b11       0x33 src/LUFA/LUFA/Drivers/USB/Core/XMEGA/USBController_XMEGA.o
-                0x00803b11                USB_EndpointTable
- COMMON         0x00803b44       0x14 src/sequencer.o
-                0x00803b44                slotSelectedBuffer
-                0x00803b48                seq_state
-                0x00803b4a                seq_traktor_mode
-                0x00803b4b                pattern
-                0x00803b4d                slotSettings
-                0x00803b4f                sequencerDisplayState
-                0x00803b51                truncate_value
-                0x00803b52                slot_clip
-                0x00803b56                selectedSlot
-                0x00803b57                swing_selection
- COMMON         0x00803b58        0x3 src/sequencer_display.o
-                0x00803b58                SeqIndicatorValue
-                0x00803b5a                seqBeatColor
- COMMON         0x00803b5b       0x12 src/sequencer_input.o
-                0x00803b5b                mod_level
-                0x00803b5f                slot_memory
-                0x00803b61                sequencerRawValue
-                0x00803b63                seq_detent_counter
-                0x00803b65                button_down_counter
- COMMON         0x00803b6d       0x7f src/sysex.o
-                0x00803b6d                sysex_buffer
- COMMON         0x00803bec       0xa1 src/native_mode.o
-                0x00803bec                nm_state
- COMMON         0x00803c8d       0x56 src/encoders.o
-                0x00803c8d                switch_animation_buffer
-                0x00803c8f                indicator_value_buffer
-                0x00803c91                raw_encoder_value
-                0x00803c93                encoder_animation_buffer
-                0x00803c95                encoder_settings
-                0x00803c97                shift_mode_midi_override
-                0x00803c9b                switch_color_buffer
-                0x00803c9d                encoder_detent_counter
-                0x00803cad                enc_switch_midi_state
-                0x00803caf                shift_mode_switch_state
-                0x00803cb3                enc_indicator_overide
-                0x00803cc3                enc_switch_toggle_state
-                0x00803cd3                switch_color_overide
- COMMON         0x00803ce3        0x8 src/midi.o
-                0x00803ce3                fifo_desc
-                0x00803ce9                g_midi_interface_info
- COMMON         0x00803ceb       0x22 src/Descriptors.o
-                0x00803ceb                SerialString
- COMMON         0x00803d0d        0x3 src/display_driver.o
-                0x00803d0d                display_frame_index
-                0x00803d0e                tick
-                0x00803d0f                animation_counter
- COMMON         0x00803d10       0x4a src/input.o
-                0x00803d10                side_switch_debounce_buffer
-                0x00803d1a                g_enc_switch_state
-                0x00803d1c                g_side_switch_down
-                0x00803d1d                g_side_prev_switch_state
-                0x00803d1e                g_side_switch_state
-                0x00803d1f                encoder_state
-                0x00803d2f                encoder_inactive_counter
-                0x00803d3f                enc_switch_debounce_buffer
-                0x00803d53                g_enc_prev_switch_state
-                0x00803d55                g_enc_switch_down
-                0x00803d57                g_enc_switch_up
-                0x00803d59                g_side_switch_up
-                0x00803d5a                PROVIDE (__bss_end, .)
-                0x0000c6d0                __data_load_start = LOADADDR (.data)
-                0x0000c7f0                __data_load_end = (__data_load_start + SIZEOF (.data))
+ COMMON         0x0080391c        0x6 src/ASF/common/services/sleepmgr/xmega/sleepmgr.o
+                0x0080391c                sleepmgr_locks
+ COMMON         0x00803922        0x8 src/ASF/xmega/drivers/dma/dma.o
+                0x00803922                dma_data
+ COMMON         0x0080392a       0x45 src/colorMap.o
+                0x0080392a                global_rgb_brightness
+                0x0080392b                encoder_last_movement
+                0x0080393b                global_animation_channels
+                0x0080393c                global_bank_animations_enabled
+                0x0080393d                global_super_knob_end
+                0x0080393e                global_ind_brightness
+                0x0080393f                global_detent_size
+                0x00803940                global_disable_shift_sw_midi
+                0x00803941                global_super_knob_start
+                0x00803942                midi_system_channel
+                0x00803943                dmach_conf
+                0x0080394e                global_dead_zone_size
+                0x0080394f                encoder_event_cycle_counts
+ COMMON         0x0080396f        0x3 src/LUFA/LUFA/Drivers/USB/Core/DeviceStandardReq.o
+                0x0080396f                USB_Device_ConfigurationNumber
+                0x00803970                USB_Device_CurrentlySelfPowered
+                0x00803971                USB_Device_RemoteWakeupEnabled
+ COMMON         0x00803972        0xa src/LUFA/LUFA/Drivers/USB/Core/USBTask.o
+                0x00803972                USB_IsInitialized
+                0x00803973                USB_DeviceState
+                0x00803974                USB_ControlRequest
+ COMMON         0x0080397c      0x191 src/LUFA/LUFA/Drivers/USB/Core/XMEGA/Endpoint_XMEGA.o
+                0x0080397c                USB_Endpoint_SelectedFIFO
+                0x0080397e                USB_Endpoint_SelectedHandle
+                0x00803980                USB_Endpoint_SelectedEndpoint
+                0x00803981                USB_Endpoint_FIFOs
+ COMMON         0x00803b0d       0x33 src/LUFA/LUFA/Drivers/USB/Core/XMEGA/USBController_XMEGA.o
+                0x00803b0d                USB_EndpointTable
+ COMMON         0x00803b40       0x14 src/sequencer.o
+                0x00803b40                slotSelectedBuffer
+                0x00803b44                seq_state
+                0x00803b46                seq_traktor_mode
+                0x00803b47                pattern
+                0x00803b49                slotSettings
+                0x00803b4b                sequencerDisplayState
+                0x00803b4d                truncate_value
+                0x00803b4e                slot_clip
+                0x00803b52                selectedSlot
+                0x00803b53                swing_selection
+ COMMON         0x00803b54        0x3 src/sequencer_display.o
+                0x00803b54                SeqIndicatorValue
+                0x00803b56                seqBeatColor
+ COMMON         0x00803b57       0x12 src/sequencer_input.o
+                0x00803b57                mod_level
+                0x00803b5b                slot_memory
+                0x00803b5d                sequencerRawValue
+                0x00803b5f                seq_detent_counter
+                0x00803b61                button_down_counter
+ COMMON         0x00803b69       0x7f src/sysex.o
+                0x00803b69                sysex_buffer
+ COMMON         0x00803be8       0xa1 src/native_mode.o
+                0x00803be8                nm_state
+ COMMON         0x00803c89       0x56 src/encoders.o
+                0x00803c89                switch_animation_buffer
+                0x00803c8b                indicator_value_buffer
+                0x00803c8d                raw_encoder_value
+                0x00803c8f                encoder_animation_buffer
+                0x00803c91                encoder_settings
+                0x00803c93                shift_mode_midi_override
+                0x00803c97                switch_color_buffer
+                0x00803c99                encoder_detent_counter
+                0x00803ca9                enc_switch_midi_state
+                0x00803cab                shift_mode_switch_state
+                0x00803caf                enc_indicator_overide
+                0x00803cbf                enc_switch_toggle_state
+                0x00803ccf                switch_color_overide
+ COMMON         0x00803cdf        0x8 src/midi.o
+                0x00803cdf                fifo_desc
+                0x00803ce5                g_midi_interface_info
+ COMMON         0x00803ce7       0x22 src/Descriptors.o
+                0x00803ce7                SerialString
+ COMMON         0x00803d09        0x3 src/display_driver.o
+                0x00803d09                display_frame_index
+                0x00803d0a                tick
+                0x00803d0b                animation_counter
+ COMMON         0x00803d0c       0x4a src/input.o
+                0x00803d0c                side_switch_debounce_buffer
+                0x00803d16                g_enc_switch_state
+                0x00803d18                g_side_switch_down
+                0x00803d19                g_side_prev_switch_state
+                0x00803d1a                g_side_switch_state
+                0x00803d1b                encoder_state
+                0x00803d2b                encoder_inactive_counter
+                0x00803d3b                enc_switch_debounce_buffer
+                0x00803d4f                g_enc_prev_switch_state
+                0x00803d51                g_enc_switch_down
+                0x00803d53                g_enc_switch_up
+                0x00803d55                g_side_switch_up
+                0x00803d56                PROVIDE (__bss_end, .)
+                0x0000c746                __data_load_start = LOADADDR (.data)
+                0x0000c862                __data_load_end = (__data_load_start + SIZEOF (.data))
 
-.noinit         0x00803d5a        0x4
+.noinit         0x00803d56        0x4
                 [!provide]                PROVIDE (__noinit_start, .)
  *(.noinit*)
- .noinit        0x00803d5a        0x4 src/jump_to_bootloader.o
-                0x00803d5a                Boot_Key
+ .noinit        0x00803d56        0x4 src/jump_to_bootloader.o
+                0x00803d56                Boot_Key
                 [!provide]                PROVIDE (__noinit_end, .)
-                0x00803d5e                _end = .
+                0x00803d5a                _end = .
                 [!provide]                PROVIDE (__heap_start, .)
 
 .eeprom         0x00810000        0x0

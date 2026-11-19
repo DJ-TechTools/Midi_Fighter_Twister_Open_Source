@@ -324,13 +324,15 @@ static void detent_demo_move(detent_demo_t *demo, int8_t pulses)
 {
 	demo->left = false;
 
-	if (demo->has_detent && encoder_is_in_detent(demo->raw)) {
+	// The size on the page, and not the saved one, so the user feels the width
+	// change as well as the escape count.
+	if (demo->has_detent && encoder_is_in_detent_sized(demo->raw, setup_detent_size)) {
 		demo->count += pulses;
 		if (demo->count > (int8_t)setup_detent_size) {
-			demo->raw  = encoder_detent_limit_high;
+			demo->raw  = detent_limit_high(setup_detent_size);
 			demo->left = true;
 		} else if (demo->count < -(int8_t)setup_detent_size) {
-			demo->raw  = encoder_detent_limit_low;
+			demo->raw  = detent_limit_low(setup_detent_size);
 			demo->left = true;
 		}
 		return;
@@ -369,7 +371,7 @@ static void detent_demo_draw(uint8_t encoder, const detent_demo_t *demo)
 {
 	uint8_t position = scale_encoder_value(demo->raw);
 
-	if (demo->has_detent && (encoder_is_in_detent(demo->raw) || demo->left)) {
+	if (demo->has_detent && (encoder_is_in_detent_sized(demo->raw, setup_detent_size) || demo->left)) {
 		position = 63;
 	}
 	set_encoder_indicator_level(encoder, position, demo->has_detent, BLENDED_BAR,

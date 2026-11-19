@@ -34,8 +34,18 @@
 #include <side_switch.h>
 
 // Constants
-const uint16_t encoder_detent_limit_low = 6240; // 6240 - ok for all modes (6250 causes high res mode to hit '64' on the way up)
-const uint16_t encoder_detent_limit_high = 6450; // 6450 - ok for all modes, (note: scale_encoder_value adds 50 to these "raw" values in velocity calc)
+// Center detent geometry. Refer to encoders.h. The size scales the window, so a
+// size of 0 leaves no window at all and the encoder steps through the center one
+// value at a time. scale_encoder_value() adds 50 to these raw values.
+int16_t detent_limit_low(uint8_t size)
+{
+	return DETENT_CENTER_RAW - ((int16_t)size * DETENT_HALF_PER_STEP) - 1;
+}
+
+int16_t detent_limit_high(uint8_t size)
+{
+	return DETENT_CENTER_RAW + ((int16_t)size * DETENT_HALF_PER_STEP) + 1;
+}
 
 // Locals
 
@@ -1041,17 +1051,23 @@ bool process_encoder_input_rotary_detent(uint8_t i, uint8_t virtual_encoder_id, 
 
 	encoder_detent_counter[i] += new_value;
 	if (encoder_detent_counter[i] > global_detent_size){ // Exiting detent (CW)
-		//raw_encoder_value[virtual_encoder_id] = 6500;
-		raw_encoder_value[virtual_encoder_id] = encoder_detent_limit_high;
-		//midi_stream_raw_cc(9,99,11);
+		raw_encoder_value[virtual_encoder_id] = detent_limit_high(global_detent_size);
 	} else if (encoder_detent_counter[i] < -global_detent_size) { // Exiting detent (CCW)
-		//raw_encoder_value[virtual_encoder_id] = 6200;
-		raw_encoder_value[virtual_encoder_id] = encoder_detent_limit_low;
-		//midi_stream_raw_cc(9,99,12);
+		raw_encoder_value[virtual_encoder_id] = detent_limit_low(global_detent_size);
 	} else { // Still In Detent
-		//midi_stream_raw_cc(9,99,13);
 		// Patch: Ensure the Detent LED is set even for higher resolution modes, like velocity sensitivity
 		indicator_value_buffer[encoder_bank][i] = 63;
+		return true;
+	}
+
+	// The encoder left the detent. Send the value it landed on. Without this the
+	// escape is silent, and the next pulse then steps on from the edge, so the
+	// edge value never goes out and the knob appears to skip it.
+	{
+		uint8_t edge = scale_encoder_value(raw_encoder_value[virtual_encoder_id]);
+		send_encoder_midi(banked_encoder_id, edge, true,
+						  encoder_is_in_shift_state(encoder_bank, i));
+		indicator_value_buffer[encoder_bank][i] = edge;
 	}
 	return true;
 }
@@ -2428,15 +2444,17 @@ int16_t clamp_encoder_raw_value(int16_t value)
 
 
 
+bool encoder_is_in_detent_sized(int16_t value, uint8_t size)
+{
+	// Size 0 is no window. The encoder then steps through the center one value at
+	// a time, and the detent is only the dot on the ring.
+	if (size == 0) { return false; }
+	return (value > detent_limit_low(size)) && (value < detent_limit_high(size));
+}
+
 bool encoder_is_in_detent(int16_t value)
 {
-	//if (value > 6200 && value < 6500) // values of 62 do not trigger the 'detent' led routines, so we need to be sure value is at least 6300
-	//if (value >= 6300 && value < 6500)
-	if (value > encoder_detent_limit_low && value < encoder_detent_limit_high) 
-	{									// - so to get value '64' to output in velocity sensing mode, we need to get down this low.
-		return true;
-	}
-	return false;
+	return encoder_is_in_detent_sized(value, global_detent_size);
 }
 
 

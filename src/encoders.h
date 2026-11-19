@@ -242,8 +242,21 @@
 		
 
 		/* Constants */
-		extern const uint16_t encoder_detent_limit_low;
-		extern const uint16_t encoder_detent_limit_high;
+		// Center detent geometry. The window is a function of the detent size, so
+		// size 0 closes it and every value through the center is reachable. At the
+		// default size of 8 the limits are 6240 and 6450, which the firmware always
+		// used. DETENT_HALF_PER_STEP is 13 because 8 * 13 is within a raw unit of
+		// the original half width of 105.
+		#define DETENT_CENTER_RAW		6345
+		#define DETENT_HALF_PER_STEP	13
+
+		// The first raw value outside the window, below and above. The detent parks
+		// the encoder on one of these when it escapes.
+		int16_t detent_limit_low(uint8_t size);
+		int16_t detent_limit_high(uint8_t size);
+		// Window test against a given size. encoder_is_in_detent() asks about the
+		// live setting; the setup menu demo asks about the size on the page.
+		bool encoder_is_in_detent_sized(int16_t value, uint8_t size);
 		
 		/* Variables */
 		

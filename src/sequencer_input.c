@@ -59,14 +59,14 @@ void process_sequencer_input(void)
 		if (new_value) {
 
 			// The filter row in the default view uses de-tents
-			if ((i>11) && (i < 16) && (sequencerDisplayState == DEFAULT) && (encoder_is_in_detent(sequencerRawValue[i]))) {
+			// The filter row keeps the default window and its own escape count. It
+			// never followed the user's detent size, and this does not change that.
+			if ((i>11) && (i < 16) && (sequencerDisplayState == DEFAULT) && (encoder_is_in_detent_sized(sequencerRawValue[i], DEF_DETENT_SIZE))) {
 				seq_detent_counter[i-12] += new_value;
 				if (seq_detent_counter[i-12] > detent_size){
-					sequencerRawValue[i] = encoder_detent_limit_high;
-					//sequencerRawValue[i] = 6500;
+					sequencerRawValue[i] = detent_limit_high(DEF_DETENT_SIZE);
 				} else if (seq_detent_counter[i-12] < -detent_size) {
-					sequencerRawValue[i] = encoder_detent_limit_low;
-					//sequencerRawValue[i] = 6200;
+					sequencerRawValue[i] = detent_limit_low(DEF_DETENT_SIZE);
 				}
 			} else if (encoder_is_in_deadzone(sequencerRawValue[i])) {
 				// The encoder is in a end zone, only change the encoder value once we have
