@@ -365,7 +365,7 @@ void send_triggers(void){
 		}
 
 		// Flush USB endpoint now now to give best timing
-		MIDI_Device_Flush(g_midi_interface_info);
+		midi_flush();
 		
 		rythmIndex++;
 		if(rythmIndex == 16){

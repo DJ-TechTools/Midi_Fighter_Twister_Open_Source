@@ -61,6 +61,42 @@ fifo_desc_t fifo_desc;
 
 USB_ClassInfo_MIDI_Device_t* g_midi_interface_info;
 
+// Set when a note, CC or flush timed out because no host reads the MIDI port; they are then dropped so the main loop does not stall for the 100 ms USB timeout.
+static bool s_midi_host_idle = false;
+
+// True when MIDI can be sent; leaves the idle state once the host takes the waiting packet.
+static bool midi_host_ready(void)
+{
+	if (!s_midi_host_idle) return true;
+	Endpoint_SelectEndpoint(g_midi_interface_info->Config.DataINEndpoint.Address);
+	if (Endpoint_IsINReady()) s_midi_host_idle = false;
+	return !s_midi_host_idle;
+}
+
+// Send a note or CC packet, or drop it while no host reads. SysEx replies keep the plain send, as a host asked for them.
+static void midi_send_event(MIDI_EventPacket_t* event)
+{
+	if (!midi_host_ready()) return;
+	if (MIDI_Device_SendEventPacket(g_midi_interface_info, event) == ENDPOINT_RWSTREAM_Timeout)
+		s_midi_host_idle = true;
+}
+
+// Flush waiting MIDI to the host; skipped while no host reads the MIDI port.
+void midi_flush(void)
+{
+	if (!midi_host_ready()) return;
+	if (MIDI_Device_Flush(g_midi_interface_info) == ENDPOINT_READYWAIT_Timeout)
+		s_midi_host_idle = true;
+}
+
+// Per-loop USB MIDI task: flushes once the IN endpoint is free, like MIDI_Device_USBTask, but notes when no host reads.
+void midi_usb_task(void)
+{
+	if (USB_DeviceState != DEVICE_STATE_Configured || !midi_host_ready()) return;
+	Endpoint_SelectEndpoint(g_midi_interface_info->Config.DataINEndpoint.Address);
+	if (Endpoint_IsINReady()) midi_flush();
+}
+
 #if 0 // -Wunused-variable
 // Setup USART options for Legacy MIDI
 static usart_serial_options_t usart_options = {
@@ -318,11 +354,7 @@ void midi_stream_raw_note(const uint8_t channel,
     midi_event.Data2       = pitch & 0x7f;   // 0..127
     midi_event.Data3       = velocity & 0x7f; // 0..127
 	if (midi_is_usb()){
-		int error_code = MIDI_Device_SendEventPacket(g_midi_interface_info, &midi_event);
-		//if (error_code){
-		//	int i = 0 + error_code;
-		//}
-		UNUSED(error_code);
+		midi_send_event(&midi_event);
 	} else {
 		#if ENABLE_LEGACY_MIDI_USART_OUTPUT > 0
 			MIDI_send_legacy_packet(&midi_event);
@@ -343,7 +375,7 @@ void midi_stream_raw_cc(const uint8_t channel,
     midi_event.Data3       = value & 0x7f;  // 0..127
 
 	if (midi_is_usb()) {
-		MIDI_Device_SendEventPacket(g_midi_interface_info, &midi_event);
+		midi_send_event(&midi_event);
 	} else {
 		#if ENABLE_LEGACY_MIDI_USART_OUTPUT > 0
 			MIDI_send_legacy_packet(&midi_event);
@@ -361,7 +393,7 @@ void midi_stream_raw_program_change(const uint8_t channel, const uint8_t program
 	midi_event.Data3       = 0;  // unused, Program Change is a 2 byte message (CIN 0xC)
 
 	if (midi_is_usb()) {
-		MIDI_Device_SendEventPacket(g_midi_interface_info, &midi_event);
+		midi_send_event(&midi_event);
 	} else {
 		#if ENABLE_LEGACY_MIDI_USART_OUTPUT > 0
 			MIDI_send_legacy_packet(&midi_event);
@@ -415,7 +447,7 @@ void midi_stream_raw_pitchbend(const uint8_t channel, const uint16_t value)
 	midi_event.Data3       = value_h ;  // 0..127
 
 	if (midi_is_usb()) {
-		MIDI_Device_SendEventPacket(g_midi_interface_info, &midi_event);
+		midi_send_event(&midi_event);
 	} else {
 		#if ENABLE_LEGACY_MIDI_USART_OUTPUT > 0
 			MIDI_send_legacy_packet(&midi_event);

@@ -1644,7 +1644,7 @@ void send_encoder_midi(uint8_t banked_encoder_idx, uint8_t value, bool state, bo
 			// Clamp to 127
 			secondary_value = secondary_value > 127 ? 127 : secondary_value;
 
-			MIDI_Device_Flush(g_midi_interface_info);
+			midi_flush();
 					
 			//midi_stream_raw_cc(encoder_settings[banked_encoder_idx].encoder_midi_channel,
 			midi_stream_raw_cc(midi_channel, 
@@ -1724,7 +1724,7 @@ void send_element_midi(enc_control_type_t type, uint8_t banked_encoder_idx, uint
 					// Clamp to 127
 					secondary_value = secondary_value > 127 ? 127 : secondary_value;
 
-					MIDI_Device_Flush(g_midi_interface_info);
+					midi_flush();
 						
 					midi_stream_raw_cc(encoder_settings[banked_encoder_idx].encoder_midi_channel,
 										encoder_settings[banked_encoder_idx].encoder_midi_number+64,

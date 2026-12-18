@@ -157,7 +157,7 @@ void Midifighter_Task(void); // -Wmissing-prototypes
 		uint16_t usb_rx_packets = 0;
 		#endif
 	
-		MIDI_Device_USBTask(g_midi_interface_info);
+		midi_usb_task(); // skips the flush while no host reads the MIDI port
 		USB_USBTask();
 	
 		// If we are using the USB MIDI connection check for and process received MIDI packets

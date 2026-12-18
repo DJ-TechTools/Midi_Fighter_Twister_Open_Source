@@ -114,6 +114,8 @@
 
 	void	midi_flush(void);
 
+	void	midi_usb_task(void);
+
 	void	midi_stream_raw_note(const uint8_t channel,
 								 const uint8_t pitch,
 								 const bool onoff,

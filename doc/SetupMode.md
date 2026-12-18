@@ -33,6 +33,8 @@ Top row, first|Off, ring lit|Hold for one second to put the unit in bootloader m
 Top row, third|Red|Press to leave setup mode. Your changes are lost.
 Top row, fourth|Green|Press to save your changes and leave setup mode.
 
+Only the blue and orange encoders turn. A turn of the other encoders does nothing: press the white, detent, red and green encoders, and hold the bootloader encoder.
+
 ## Device number
 
 Use a different device number for each Twister when you connect more than one unit to the same computer. The number changes the name that your computer shows. Unit 1 is `Midi Fighter Twister`. Unit 2 is `Midi Fighter Twister 2`, and so on to unit 8.
